@@ -3,7 +3,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const API = 'https://graph.instagram.com/v23.0';
-const TOKEN = process.env.IG_TOKEN;
+const TOKEN = (process.env.IG_TOKEN || '').trim();
 const ARCHIVO = new URL('../data/instagram.json', import.meta.url);
 if (!TOKEN) { console.error('Falta IG_TOKEN'); process.exit(1); }
 
