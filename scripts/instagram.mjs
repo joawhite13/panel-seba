@@ -36,7 +36,13 @@ try { db = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch {}
 // Los tokens "IG…" van contra graph.instagram.com; los "EAA…" (inicio de sesión unificado / Facebook) contra graph.facebook.com.
 const CAMPOS = 'username,name,followers_count,follows_count,media_count,profile_picture_url';
 let IGID = 'me';
-if (TOKEN.startsWith('EAA')) {
+let usarFacebook = TOKEN.startsWith('EAA');
+console.log('Token empieza con', TOKEN.slice(0, 4), '| largo', TOKEN.length);
+if (!usarFacebook) {
+  try { await get('/me', { fields: 'username' }); }
+  catch (e) { console.log('graph.instagram.com no lo acepta:', e.message, '→ pruebo graph.facebook.com'); usarFacebook = true; }
+}
+if (usarFacebook) {
   API = `https://graph.facebook.com/${V}`;
   try {
     const r = await get('/me', { fields: 'id,' + CAMPOS });
