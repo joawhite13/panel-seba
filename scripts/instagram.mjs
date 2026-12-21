@@ -2,7 +2,8 @@
 // Necesita la variable de entorno IG_TOKEN (token de la API de Instagram con inicio de sesión de Instagram).
 import { readFile, writeFile } from 'node:fs/promises';
 
-const API = 'https://graph.instagram.com/v23.0';
+const V = 'v23.0';
+let API = `https://graph.instagram.com/${V}`;
 const TOKEN = (process.env.IG_TOKEN || '').trim();
 const ARCHIVO = new URL('../data/instagram.json', import.meta.url);
 if (!TOKEN) { console.error('Falta IG_TOKEN'); process.exit(1); }
@@ -32,12 +33,29 @@ const hoy = new Date().toISOString().slice(0, 10);
 let db = { cuenta: {}, historial: [], posts: {} };
 try { db = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch {}
 
-const yo = await get('/me', { fields: 'user_id,username,name,followers_count,follows_count,media_count,profile_picture_url' });
+// Los tokens "IG…" van contra graph.instagram.com; los "EAA…" (inicio de sesión unificado / Facebook) contra graph.facebook.com.
+const CAMPOS = 'username,name,followers_count,follows_count,media_count,profile_picture_url';
+let IGID = 'me';
+if (TOKEN.startsWith('EAA')) {
+  API = `https://graph.facebook.com/${V}`;
+  try {
+    const r = await get('/me', { fields: 'id,' + CAMPOS });
+    if (r.username) IGID = r.id; else throw new Error('sin username');
+  } catch (e) {
+    console.log('Probando por páginas:', e.message);
+    const { data } = await get('/me/accounts', { fields: 'instagram_business_account' });
+    const p = (data || []).find(x => x.instagram_business_account);
+    if (!p) throw new Error('El token EAA no da acceso a ninguna cuenta de Instagram.');
+    IGID = p.instagram_business_account.id;
+  }
+}
+console.log('API:', API.includes('facebook') ? 'graph.facebook.com' : 'graph.instagram.com', '| largo del token:', TOKEN.length);
+const yo = await get('/' + IGID, { fields: CAMPOS });
 db.cuenta = { usuario: yo.username, nombre: yo.name, foto: yo.profile_picture_url, actualizado: new Date().toISOString() };
 db.historial = db.historial.filter(h => h.fecha !== hoy);
 db.historial.push({ fecha: hoy, seguidores: yo.followers_count, siguiendo: yo.follows_count, publicaciones: yo.media_count });
 
-let pagina = await get('/me/media', { fields: 'id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit: 50 });
+let pagina = await get(`/${IGID}/media`, { fields: 'id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit: 50 });
 const medias = [...pagina.data];
 while (pagina.paging?.next && medias.length < 300) {
   pagina = await (await fetch(pagina.paging.next)).json();
@@ -62,7 +80,7 @@ for (const m of medias) {
 
 // Renovar el token (dura 60 días; renovarlo lo extiende). Si cambia, hay que actualizar el secreto a mano.
 try {
-  const r = await get('/refresh_access_token', { grant_type: 'ig_refresh_token' }).catch(() => null);
+  const r = API.includes('facebook') ? null : await get('/refresh_access_token', { grant_type: 'ig_refresh_token' }).catch(() => null);
   if (r) {
     const dias = Math.round(r.expires_in / 86400);
     db.cuenta.tokenVence = new Date(Date.now() + r.expires_in * 1000).toISOString().slice(0, 10);
