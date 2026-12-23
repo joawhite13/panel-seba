@@ -23,6 +23,12 @@ jobs:
           YT_KEY: ${{ secrets.YT_KEY || secrets.YT_TOKEN }}
         run: node scripts/youtube.mjs
         continue-on-error: true
+      - name: TikTok
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+        run: node scripts/tiktok.mjs
+        continue-on-error: true
       - name: Guardar datos
         run: |
           git config user.name "panel-bot"
