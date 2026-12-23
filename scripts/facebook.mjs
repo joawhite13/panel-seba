@@ -2,7 +2,11 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { api, cuentas } from './meta.mjs';
 const ARCHIVO = new URL('../data/facebook.json', import.meta.url);
-const { pagina, tokenPagina } = await cuentas();
+const { pagina, tokenPagina, tipo } = await cuentas();
+try {
+  const { data: d } = await api('/debug_token', { input_token: (await import('./meta.mjs')).TOKEN });
+  console.log(`Token de ${tipo}; vence: ${d.expires_at ? new Date(d.expires_at * 1000).toISOString().slice(0, 10) : 'nunca'}; permisos: ${(d.scopes || []).join(',')}`);
+} catch (e) { console.log('No pude revisar el token:', e.message); }
 const pg = (path, params, method) => api(path, params, method, tokenPagina);
 
 const hoy = new Date().toISOString().slice(0, 10);
