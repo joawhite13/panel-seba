@@ -15,5 +15,6 @@ jobs:
           node-version: 20
       - env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_TOKEN: ${{ secrets.IG_USER_TOKEN }}
           BUSQUEDAS: ${{ inputs.busquedas }}
         run: node scripts/audio.mjs
