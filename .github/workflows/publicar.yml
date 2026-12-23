@@ -14,9 +14,9 @@ on:
       redes:
         description: 'Redes separadas por coma'
         required: true
-        default: instagram,tiktok,youtube
+        default: instagram,facebook,tiktok,youtube
       texto_instagram:
-        description: 'Texto del Reel (con hashtags)'
+        description: 'Texto del Reel de Instagram y Facebook (con hashtags)'
         required: false
       titulo_youtube:
         description: 'Título del Short'
@@ -50,6 +50,15 @@ jobs:
           VIDEO_URL: https://raw.githubusercontent.com/${{ github.repository }}/videos/${{ inputs.video }}
           MODO: ${{ inputs.modo }}
         run: node scripts/publicar/instagram.mjs /tmp/video.mp4 "$MODO"
+      - name: Facebook
+        if: contains(inputs.redes, 'facebook')
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TEXTO: ${{ inputs.texto_instagram }}
+          MODO: ${{ inputs.modo }}
+          VIDEO_URL: https://raw.githubusercontent.com/${{ github.repository }}/videos/${{ inputs.video }}
+        run: node scripts/publicar/facebook.mjs /tmp/video.mp4 "$MODO"
       - name: TikTok
         if: contains(inputs.redes, 'tiktok')
         continue-on-error: true

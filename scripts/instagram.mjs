@@ -33,34 +33,14 @@ const hoy = new Date().toISOString().slice(0, 10);
 let db = { cuenta: {}, historial: [], posts: {} };
 try { db = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch {}
 
-// Los tokens "IG…" van contra graph.instagram.com; los "EAA…" (inicio de sesión unificado / Facebook) contra graph.facebook.com.
 const CAMPOS = 'username,name,followers_count,follows_count,media_count,profile_picture_url';
 let IGID = 'me';
-let usarFacebook = TOKEN.startsWith('EA');
-console.log('Token empieza con', TOKEN.slice(0, 4), '| largo', TOKEN.length);
-if (!usarFacebook) {
-  try { await get('/me', { fields: 'username' }); }
-  catch (e) { console.log('graph.instagram.com no lo acepta:', e.message, '→ pruebo graph.facebook.com'); usarFacebook = true; }
-}
-if (usarFacebook) {
+if (TOKEN.startsWith('EA')) {
   API = `https://graph.facebook.com/${V}`;
-  try {
-    const r = await get('/me', { fields: 'id,' + CAMPOS });
-    if (r.username) IGID = r.id; else throw new Error('sin username');
-  } catch (e) {
-    // Token de usuario de Facebook: se busca la cuenta de Instagram por página o portfolio.
-    const probar = async (path, params) => { try { const r = await get(path, params); return r; } catch (e) { console.log('Falló', path, e.message); return null; } };
-    await probar('/me', { fields: 'id,name' });
-    await probar('/me/permissions', {});
-    const pags = await probar('/me/accounts', { fields: 'instagram_business_account' });
-    const negs = await probar('/me/businesses', { fields: 'id,name,owned_instagram_accounts{id,username},instagram_business_accounts{id,username}' });
-    const p = (pags?.data || []).find(x => x.instagram_business_account);
-    const n = (negs?.data || []).map(b => b.owned_instagram_accounts?.data?.[0] || b.instagram_business_accounts?.data?.[0]).find(Boolean);
-    IGID = p?.instagram_business_account.id || n?.id;
-    if (!IGID) throw new Error('El token no da acceso a ninguna cuenta de Instagram.');
-  }
+  const { cuentas } = await import('./meta.mjs');
+  IGID = (await cuentas()).ig;
+  if (!IGID) throw new Error('No encontré la cuenta de Instagram vinculada.');
 }
-console.log('API:', API.includes('facebook') ? 'graph.facebook.com' : 'graph.instagram.com', '| largo del token:', TOKEN.length);
 const yo = await get('/' + IGID, { fields: CAMPOS });
 db.cuenta = { usuario: yo.username, nombre: yo.name, foto: yo.profile_picture_url, actualizado: new Date().toISOString() };
 db.historial = db.historial.filter(h => h.fecha !== hoy);

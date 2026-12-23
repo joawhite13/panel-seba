@@ -1,23 +1,18 @@
 // Publica un Reel en Instagram (subida directa del archivo, sin hostearlo). Usa IG_TOKEN (token EA… de Facebook).
 import { readFile, stat } from 'node:fs/promises';
-const V = 'v23.0', G = `https://graph.facebook.com/${V}`;
+const V = 'v23.0';
 const TOKEN = (process.env.IG_TOKEN || '').trim();
 const [, , VIDEO, MODO] = process.argv;
 const TEXTO = process.env.TEXTO || '';
 
-async function api(path, params = {}, method = 'GET') {
-  const url = new URL(G + path);
-  for (const [k, v] of Object.entries({ ...params, access_token: TOKEN })) url.searchParams.set(k, v);
-  const j = await (await fetch(url, { method })).json();
-  if (j.error) throw new Error(`${path}: ${j.error.message}`);
-  return j;
-}
-
-const perms = (await api('/me/permissions')).data.filter(p => p.status === 'granted').map(p => p.permission);
-const { data } = await api('/me/accounts', { fields: 'instagram_business_account' });
-const IG = data.find(x => x.instagram_business_account)?.instagram_business_account.id;
+import { api as metaApi, cuentas } from '../meta.mjs';
+const api = (path, params = {}, method = 'GET') => metaApi(path, params, method);
+const { ig: IG, tipo } = await cuentas();
 if (!IG) throw new Error('No encontré la cuenta de Instagram.');
-if (!perms.includes('instagram_content_publish')) throw new Error('Falta el permiso instagram_content_publish en IG_TOKEN.');
+if (tipo === 'usuario') {
+  const perms = (await api('/me/permissions')).data.filter(p => p.status === 'granted').map(p => p.permission);
+  if (!perms.includes('instagram_content_publish')) throw new Error('Falta el permiso instagram_content_publish en IG_TOKEN.');
+}
 const { size } = await stat(VIDEO);
 console.log(`Instagram listo: cuenta ${IG}, permiso de publicar OK, video ${(size / 1e6).toFixed(1)} MB.`);
 if (MODO !== 'publicar') process.exit(0);

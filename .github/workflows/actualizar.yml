@@ -18,6 +18,11 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: node scripts/instagram.mjs
         continue-on-error: true
+      - name: Facebook
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node scripts/facebook.mjs
+        continue-on-error: true
       - name: YouTube
         env:
           YT_KEY: ${{ secrets.YT_KEY || secrets.YT_TOKEN }}
