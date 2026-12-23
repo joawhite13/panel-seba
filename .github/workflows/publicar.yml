@@ -38,9 +38,9 @@ jobs:
         env:
           VIDEO: ${{ inputs.video }}
         run: |
-          git fetch --depth 1 origin videos
-          git show "origin/videos:$VIDEO" > /tmp/video.mp4
-          ls -la /tmp/video.mp4
+          if git fetch --depth 1 origin videos && git show "origin/videos:$VIDEO" > /tmp/video.mp4; then ls -la /tmp/video.mp4
+          elif [ "${{ inputs.modo }}" = "probar" ]; then echo "Sin video: solo reviso permisos"; : > /tmp/video.mp4
+          else echo "No encontré el video $VIDEO"; exit 1; fi
       - name: Instagram
         if: contains(inputs.redes, 'instagram')
         continue-on-error: true
