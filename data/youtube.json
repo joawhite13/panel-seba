@@ -3,15 +3,31 @@
   "usuario": "curiosidadesconseba-k1c",
   "nombre": "Curiosidades con Seba",
   "foto": "https://yt3.ggpht.com/tKehOvy9Ka6Ui3Yk7DKkIvBWkA5SrnpbVyIdZooGkdIYiDGLibe_F9pcJAQCko1ISII_okAJ=s88-c-k-c0x00ffffff-no-rj",
-  "actualizado": "2026-12-23T16:59:45.945Z"
+  "actualizado": "2026-12-23T21:43:11.173Z"
  },
  "historial": [
   {
    "fecha": "2026-12-23",
    "seguidores": 0,
    "vistasCanal": 0,
-   "publicaciones": 0
+   "publicaciones": 1
   }
  ],
- "posts": {}
+ "posts": {
+  "-Oes8U9NJjM": {
+   "historial": [
+    {
+     "fecha": "2026-12-23",
+     "vistas": 0,
+     "likes": 0,
+     "comentarios": 0
+    }
+   ],
+   "texto": "¿Por qué te vas para adelante cuando el colectivo frena?",
+   "tipo": "Short",
+   "link": "https://www.youtube.com/watch?v=-Oes8U9NJjM",
+   "fecha": "2026-12-23T21:41:13Z",
+   "miniatura": "https://i.ytimg.com/vi/-Oes8U9NJjM/mqdefault.jpg"
+  }
+ }
 }
