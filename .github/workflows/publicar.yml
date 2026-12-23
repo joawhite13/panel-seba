@@ -1,0 +1,77 @@
+name: Publicar video
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: 'Archivo en la rama "videos" (ej. colectivo.mp4)'
+        required: true
+      modo:
+        description: 'probar = solo revisa permisos; publicar = sube de verdad'
+        required: true
+        default: probar
+        type: choice
+        options: [probar, publicar]
+      redes:
+        description: 'Redes separadas por coma'
+        required: true
+        default: instagram,tiktok,youtube
+      texto_instagram:
+        description: 'Texto del Reel (con hashtags)'
+        required: false
+      titulo_youtube:
+        description: 'Título del Short'
+        required: false
+      texto_youtube:
+        description: 'Descripción del Short'
+        required: false
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Traer el video
+        env:
+          VIDEO: ${{ inputs.video }}
+        run: |
+          git fetch --depth 1 origin videos
+          git show "origin/videos:$VIDEO" > /tmp/video.mp4
+          ls -la /tmp/video.mp4
+      - name: Instagram
+        if: contains(inputs.redes, 'instagram')
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TEXTO: ${{ inputs.texto_instagram }}
+          MODO: ${{ inputs.modo }}
+        run: node scripts/publicar/instagram.mjs /tmp/video.mp4 "$MODO"
+      - name: TikTok
+        if: contains(inputs.redes, 'tiktok')
+        continue-on-error: true
+        env:
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          MODO: ${{ inputs.modo }}
+        run: node scripts/publicar/tiktok.mjs /tmp/video.mp4 "$MODO"
+      - name: YouTube
+        if: contains(inputs.redes, 'youtube')
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          TITULO: ${{ inputs.titulo_youtube }}
+          TEXTO: ${{ inputs.texto_youtube }}
+          MODO: ${{ inputs.modo }}
+        run: node scripts/publicar/youtube.mjs /tmp/video.mp4 "$MODO"
+      - name: Guardar conexión renovada de TikTok
+        if: always()
+        run: |
+          git config user.name "panel-bot"
+          git config user.email "panel-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Renovar conexión"
+          git pull --rebase -q && git push
