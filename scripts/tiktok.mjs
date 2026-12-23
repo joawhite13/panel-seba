@@ -26,8 +26,8 @@ const hoy = new Date().toISOString().slice(0, 10);
 let db = { cuenta: {}, historial: [], posts: {} };
 try { db = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch {}
 
-const { user: u } = await api('/user/info/?fields=open_id,username,display_name,avatar_url,follower_count,likes_count,video_count');
-db.cuenta = { usuario: u.username || u.display_name, nombre: u.display_name, foto: u.avatar_url, actualizado: new Date().toISOString() };
+const { user: u } = await api('/user/info/?fields=open_id,display_name,avatar_url,follower_count,likes_count,video_count');
+db.cuenta = { usuario: u.display_name, nombre: u.display_name, foto: u.avatar_url, actualizado: new Date().toISOString() };
 db.historial = db.historial.filter(h => h.fecha !== hoy);
 db.historial.push({ fecha: hoy, seguidores: u.follower_count, likesTotales: u.likes_count, publicaciones: u.video_count });
 
