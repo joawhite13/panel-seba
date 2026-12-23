@@ -48,8 +48,8 @@ if (usarFacebook) {
     const r = await get('/me', { fields: 'id,' + CAMPOS });
     if (r.username) IGID = r.id; else throw new Error('sin username');
   } catch (e) {
-    console.log('Probando por páginas:', e.message);
-    const probar = async (path, params) => { try { const r = await get(path, params); console.log('DIAG', path, JSON.stringify(r).slice(0, 400)); return r; } catch (e) { console.log('DIAG', path, 'ERROR', e.message); return null; } };
+    // Token de usuario de Facebook: se busca la cuenta de Instagram por página o portfolio.
+    const probar = async (path, params) => { try { const r = await get(path, params); return r; } catch (e) { console.log('Falló', path, e.message); return null; } };
     await probar('/me', { fields: 'id,name' });
     await probar('/me/permissions', {});
     const pags = await probar('/me/accounts', { fields: 'instagram_business_account' });
