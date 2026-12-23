@@ -6,130 +6,182 @@
 <meta name="robots" content="noindex">
 <title>Panel · Curiosidades con Seba</title>
 <style>
-  :root { --bg:#f6f6f4; --surface:#ffffff; --text:#191919; --text2:#666666; --grid:#e6e6e6; --serie:#257de0; --up:#006c10; --down:#b42318; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111111; --surface:#191919; --text:#efefef; --text2:#9c9c9c; --grid:#2c2c2c; --serie:#338ced; --up:#53c556; --down:#ff7b6b; } }
-  * { box-sizing: border-box; }
-  body { margin:0; font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
-  main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; }
-  header { display:flex; align-items:center; gap:12px; margin-bottom:20px; }
-  header img { width:48px; height:48px; border-radius:50%; }
-  h1 { font-size:22px; margin:0; } h2 { font-size:16px; margin:0 0 12px; }
+  :root { --bg:#0e0f1a; --surface:#181a2b; --surface2:#21243a; --text:#f3f3f7; --text2:#a3a6bd; --grid:#2c2f48; --up:#53c556; --down:#ff7b6b; --c:#7c6cff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:radial-gradient(1200px 600px at 10% -10%,#2a1f5c 0%,transparent 60%),radial-gradient(900px 500px at 100% 0%,#5c1f3f 0%,transparent 55%),var(--bg); background-attachment:fixed; color:var(--text); min-height:100vh; }
+  main { max-width:1120px; margin:0 auto; padding:28px 16px 56px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
+  .logo { width:52px; height:52px; border-radius:16px; display:grid; place-items:center; font-size:28px; background:linear-gradient(135deg,#ff4d8d,#7c6cff 55%,#25d4f0); box-shadow:0 6px 24px #7c6cff55; }
+  h1 { font-size:24px; margin:0; letter-spacing:-.3px; } h2 { font-size:16px; margin:0 0 14px; }
   .sub { color:var(--text2); font-size:13px; }
-  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-bottom:16px; }
-  .card { background:var(--surface); border-radius:12px; padding:16px; }
-  .tile .v { font-size:28px; font-weight:650; font-variant-numeric:tabular-nums; }
+  nav { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:22px; }
+  nav button { border:0; cursor:pointer; font:inherit; font-weight:600; color:var(--text2); background:var(--surface); padding:10px 18px; border-radius:999px; display:flex; gap:8px; align-items:center; transition:.15s; }
+  nav button:hover { color:var(--text); }
+  nav button.on { color:#fff; background:var(--g); box-shadow:0 6px 20px color-mix(in srgb,var(--c) 45%,transparent); }
+  .dot { width:9px; height:9px; border-radius:50%; background:var(--c); } nav button.on .dot { background:#fff; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(165px,1fr)); gap:12px; margin-bottom:16px; }
+  .card { background:var(--surface); border-radius:16px; padding:18px; border:1px solid #ffffff0d; }
+  .tile { position:relative; overflow:hidden; }
+  .tile::before { content:""; position:absolute; inset:0 0 auto 0; height:4px; background:var(--g); }
+  .tile .v { font-size:30px; font-weight:750; font-variant-numeric:tabular-nums; letter-spacing:-.5px; }
   .tile .l { color:var(--text2); font-size:13px; }
   .d { font-size:13px; } .d.up { color:var(--up); } .d.down { color:var(--down); }
   .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
   @media (max-width:760px){ .grid2 { grid-template-columns:1fr; } }
+  .redes { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin-bottom:16px; }
+  .red { background:var(--surface); border-radius:16px; padding:18px; cursor:pointer; border:1px solid #ffffff0d; position:relative; overflow:hidden; }
+  .red::after { content:""; position:absolute; inset:auto -40px -60px auto; width:160px; height:160px; border-radius:50%; background:var(--g); opacity:.18; }
+  .red .n { font-weight:700; display:flex; align-items:center; gap:8px; margin-bottom:10px; }
+  .red .row { display:flex; gap:24px; } .red .v { font-size:24px; font-weight:750; } .red .l { color:var(--text2); font-size:12px; }
   svg { width:100%; height:auto; display:block; overflow:visible; }
   svg text { fill:var(--text2); font-size:11px; }
-  .tip { position:fixed; pointer-events:none; background:var(--text); color:var(--surface); padding:6px 8px; border-radius:6px; font-size:12px; display:none; z-index:9; white-space:nowrap; }
+  .tip { position:fixed; pointer-events:none; background:#fff; color:#111; padding:6px 9px; border-radius:8px; font-size:12px; display:none; z-index:9; white-space:nowrap; box-shadow:0 4px 16px #0006; }
   table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
-  th, td { padding:8px 6px; text-align:right; border-bottom:1px solid var(--grid); }
+  th, td { padding:9px 6px; text-align:right; border-bottom:1px solid var(--grid); }
   th:first-child, td:first-child { text-align:left; }
   th { color:var(--text2); font-weight:500; font-size:13px; cursor:pointer; user-select:none; }
-  td a { color:var(--text); }
+  td a { color:var(--text); text-decoration:none; } td a:hover { text-decoration:underline; }
+  .tag { font-size:11px; padding:2px 7px; border-radius:999px; background:var(--surface2); color:var(--text2); margin-left:6px; }
   .scroll { overflow-x:auto; }
-  .vacio { color:var(--text2); padding:24px 0; text-align:center; }
+  .vacio { color:var(--text2); padding:26px 0; text-align:center; }
+  .pronto { text-align:center; padding:48px 20px; } .pronto .big { font-size:46px; }
 </style>
 </head>
 <body>
 <main>
-  <header><img id="foto" alt="" hidden><div><h1 id="titulo">Curiosidades con Seba</h1><div class="sub" id="actualizado">Cargando…</div></div></header>
-  <section class="tiles" id="tiles"></section>
-  <section class="grid2">
-    <div class="card"><h2>Seguidores</h2><div id="g-seg"></div></div>
-    <div class="card"><h2>Vistas por publicación (últimas 12)</h2><div id="g-vistas"></div></div>
-  </section>
-  <section class="card"><h2>Todas las publicaciones</h2><div class="scroll"><table id="tabla"></table></div></section>
+  <header><div class="logo">🔬</div><div><h1>Curiosidades con Seba</h1><div class="sub" id="actualizado">Cargando…</div></div></header>
+  <nav id="nav"></nav>
+  <div id="vista"></div>
 </main>
 <div class="tip" id="tip"></div>
 <script>
+const REDES = {
+  instagram: { nombre:'Instagram', emoji:'📸', c:'#ff4d8d', g:'linear-gradient(135deg,#feda75,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5)' },
+  tiktok:    { nombre:'TikTok',    emoji:'🎵', c:'#25d4f0', g:'linear-gradient(135deg,#25f4ee,#3a3a50 50%,#fe2c55)' },
+  youtube:   { nombre:'YouTube',   emoji:'▶️', c:'#ff3b3b', g:'linear-gradient(135deg,#ff6b6b,#ff0000 60%,#b30000)' },
+};
+const RESUMEN = { nombre:'Resumen', emoji:'✨', c:'#7c6cff', g:'linear-gradient(135deg,#ff4d8d,#7c6cff 55%,#25d4f0)' };
+const DATOS = {};
 const fmt = n => n == null ? '–' : n.toLocaleString('es-AR');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
 const tip = document.getElementById('tip');
-function mostrar(e, html) { tip.innerHTML = html; tip.style.display = 'block'; tip.style.left = (e.clientX + 12) + 'px'; tip.style.top = (e.clientY + 12) + 'px'; }
-function ocultar() { tip.style.display = 'none'; }
+const mostrar = (e, h) => { tip.innerHTML = h; tip.style.display = 'block'; tip.style.left = (e.clientX + 14) + 'px'; tip.style.top = (e.clientY + 14) + 'px'; };
+const ocultar = () => tip.style.display = 'none';
 const ultimo = p => p.historial[p.historial.length - 1] || {};
-const fechaCorta = s => new Date(s + (s.length === 10 ? 'T12:00' : '')).toLocaleDateString('es-AR', { day:'numeric', month:'short' });
+const fechaCorta = s => new Date(s.length === 10 ? s + 'T12:00' : s).toLocaleDateString('es-AR', { day:'numeric', month:'short' });
+const posts = db => Object.values(db?.posts || {});
+const suma = (db, k) => posts(db).reduce((s, p) => s + (ultimo(p)[k] || 0), 0);
+const hay = db => db && db.cuenta && db.cuenta.actualizado;
 
-function lineChart(el, puntos) {
-  if (puntos.length < 2) { el.innerHTML = `<div class="vacio">${puntos.length ? `Hoy: ${fmt(puntos[0].y)}. ` : ''}El gráfico aparece cuando haya 2 días de datos.</div>`; return; }
-  const W = 480, H = 220, L = 40, R = 10, T = 10, B = 24;
+function lineChart(el, puntos, color) {
+  if (puntos.length < 2) { el.innerHTML = `<div class="vacio">${puntos.length ? `Hoy: <b>${fmt(puntos[0].y)}</b>. ` : ''}El gráfico aparece cuando haya 2 días de datos.</div>`; return; }
+  const W = 480, H = 220, L = 40, R = 10, T = 10, B = 24, id = 'g' + Math.random().toString(36).slice(2, 7);
   const ys = puntos.map(p => p.y), min = Math.min(...ys), max = Math.max(...ys), rango = (max - min) || 1;
   const x = i => L + i * (W - L - R) / (puntos.length - 1), y = v => T + (H - T - B) * (1 - (v - min) / rango);
   const d = puntos.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.y).toFixed(1)}`).join('');
   const ticks = [min, Math.round((min + max) / 2), max].filter((v, i, a) => a.indexOf(v) === i);
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}"><defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${color}" stop-opacity=".35"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>
     ${ticks.map(v => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${fmt(v)}</text>`).join('')}
     <text x="${L}" y="${H - 6}">${fechaCorta(puntos[0].x)}</text><text x="${W - R}" y="${H - 6}" text-anchor="end">${fechaCorta(puntos.at(-1).x)}</text>
-    <path d="${d}" fill="none" stroke="var(--serie)" stroke-width="2" stroke-linejoin="round"/>
-    <line id="cross" y1="${T}" y2="${H - B}" stroke="var(--text2)" stroke-dasharray="3 3" visibility="hidden"/>
-    <circle id="dot" r="4" fill="var(--serie)" stroke="var(--surface)" stroke-width="2" visibility="hidden"/>
-    <rect x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent" id="hit"/></svg>`;
-  const svg = el.querySelector('svg'), cross = svg.querySelector('#cross'), dot = svg.querySelector('#dot');
-  svg.querySelector('#hit').addEventListener('mousemove', e => {
+    <path d="${d}L${x(puntos.length - 1)},${H - B}L${L},${H - B}Z" fill="url(#${id})"/>
+    <path d="${d}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>
+    <line class="cross" y1="${T}" y2="${H - B}" stroke="var(--text2)" stroke-dasharray="3 3" visibility="hidden"/>
+    <circle class="pt" r="5" fill="${color}" stroke="var(--surface)" stroke-width="2" visibility="hidden"/>
+    <rect class="hit" x="${L}" y="0" width="${W - L - R}" height="${H}" fill="transparent"/></svg>`;
+  const svg = el.querySelector('svg'), cross = svg.querySelector('.cross'), pt = svg.querySelector('.pt'), hit = svg.querySelector('.hit');
+  hit.addEventListener('mousemove', e => {
     const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width;
     const i = Math.max(0, Math.min(puntos.length - 1, Math.round((px - L) / ((W - L - R) / (puntos.length - 1)))));
-    cross.setAttribute('x1', x(i)); cross.setAttribute('x2', x(i)); cross.setAttribute('visibility', 'visible');
-    dot.setAttribute('cx', x(i)); dot.setAttribute('cy', y(puntos[i].y)); dot.setAttribute('visibility', 'visible');
+    for (const a of ['x1', 'x2']) cross.setAttribute(a, x(i));
+    cross.setAttribute('visibility', 'visible'); pt.setAttribute('cx', x(i)); pt.setAttribute('cy', y(puntos[i].y)); pt.setAttribute('visibility', 'visible');
     mostrar(e, `${fechaCorta(puntos[i].x)}: <b>${fmt(puntos[i].y)}</b> seguidores`);
   });
-  svg.querySelector('#hit').addEventListener('mouseleave', () => { ocultar(); cross.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); });
+  hit.addEventListener('mouseleave', () => { ocultar(); cross.setAttribute('visibility', 'hidden'); pt.setAttribute('visibility', 'hidden'); });
 }
 
-function barChart(el, filas) {
+function barChart(el, filas, color) {
   if (!filas.length) { el.innerHTML = '<div class="vacio">Todavía no hay publicaciones.</div>'; return; }
-  const W = 480, fila = 26, L = 150, R = 50, H = filas.length * fila;
-  const max = Math.max(1, ...filas.map(f => f.v || 0));
+  const W = 480, fila = 28, L = 150, R = 54, H = filas.length * fila, max = Math.max(1, ...filas.map(f => f.v || 0));
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">${filas.map((f, i) => {
-    const w = Math.max(2, (f.v || 0) / max * (W - L - R)), yy = i * fila;
-    const etiqueta = f.n.length > 24 ? f.n.slice(0, 23) + '…' : f.n;
+    const w = Math.max(3, (f.v || 0) / max * (W - L - R)), yy = i * fila, et = f.n.length > 24 ? f.n.slice(0, 23) + '…' : f.n;
     return `<g class="b" data-i="${i}"><rect x="0" y="${yy}" width="${W}" height="${fila}" fill="transparent"/>
-      <text x="${L - 8}" y="${yy + 17}" text-anchor="end">${etiqueta.replace(/</g, '&lt;')}</text>
-      <rect x="${L}" y="${yy + 5}" width="${w}" height="${fila - 10}" rx="4" fill="var(--serie)"/>
-      <text x="${L + w + 6}" y="${yy + 17}">${fmt(f.v)}</text></g>`;
+      <text x="${L - 8}" y="${yy + 18}" text-anchor="end">${esc(et)}</text>
+      <rect x="${L}" y="${yy + 6}" width="${w}" height="${fila - 12}" rx="4" fill="${f.color || color}"/>
+      <text x="${L + w + 6}" y="${yy + 18}" style="fill:var(--text)">${fmt(f.v)}</text></g>`;
   }).join('')}</svg>`;
-  el.querySelectorAll('.b').forEach(g => {
-    const f = filas[g.dataset.i];
-    g.addEventListener('mousemove', e => mostrar(e, `${f.n.replace(/</g, '&lt;')}<br><b>${fmt(f.v)}</b> vistas · ${fechaCorta(f.f.slice(0, 10))}`));
-    g.addEventListener('mouseleave', ocultar);
-  });
+  el.querySelectorAll('.b').forEach(g => { const f = filas[g.dataset.i];
+    g.addEventListener('mousemove', e => mostrar(e, `${esc(f.n)}<br><b>${fmt(f.v)}</b> vistas · ${fechaCorta(f.f)}${f.red ? ' · ' + f.red : ''}`));
+    g.addEventListener('mouseleave', ocultar); });
 }
 
-function tabla(posts) {
-  const cols = [['texto', 'Publicación'], ['fecha', 'Fecha'], ['vistas', 'Vistas'], ['alcance', 'Alcance'], ['likes', 'Likes'], ['comentarios', 'Coment.'], ['guardados', 'Guard.'], ['compartidos', 'Compart.']];
-  const filas = posts.map(p => ({ ...ultimo(p), texto: p.texto || '(sin texto)', link: p.link, fecha: p.fecha, tipo: p.tipo }));
+function tabla(el, lista) {
+  const todas = [['vistas', 'Vistas'], ['alcance', 'Alcance'], ['likes', 'Likes'], ['comentarios', 'Coment.'], ['guardados', 'Guard.'], ['compartidos', 'Compart.']];
+  const filas = lista.map(p => ({ ...ultimo(p), texto: p.texto || '(sin texto)', link: p.link, fecha: p.fecha, tipo: p.tipo }));
+  const cols = [['texto', 'Publicación'], ['fecha', 'Fecha'], ...todas.filter(([k]) => filas.some(f => f[k] != null))];
   let orden = 'fecha', asc = false;
-  const t = document.getElementById('tabla');
-  function pintar() {
+  const pintar = () => {
     filas.sort((a, b) => { const A = a[orden] ?? -1, B = b[orden] ?? -1; return (A > B ? 1 : A < B ? -1 : 0) * (asc ? 1 : -1); });
-    t.innerHTML = `<thead><tr>${cols.map(([k, n]) => `<th data-k="${k}">${n}${k === orden ? (asc ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody>${
-      filas.map(f => `<tr><td><a href="${f.link}" target="_blank" rel="noopener">${f.texto.replace(/</g, '&lt;')}</a> <span class="sub">${f.tipo || ''}</span></td><td>${fechaCorta(f.fecha.slice(0, 10))}</td>${cols.slice(2).map(([k]) => `<td>${fmt(f[k])}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="8" class="vacio">Todavía no hay publicaciones.</td></tr>`}</tbody>`;
-    t.querySelectorAll('th').forEach(th => th.onclick = () => { asc = th.dataset.k === orden ? !asc : false; orden = th.dataset.k; pintar(); });
-  }
+    el.innerHTML = `<table><thead><tr>${cols.map(([k, n]) => `<th data-k="${k}">${n}${k === orden ? (asc ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead><tbody>${
+      filas.map(f => `<tr><td><a href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.texto)}</a>${f.tipo ? `<span class="tag">${esc(f.tipo)}</span>` : ''}</td><td>${fechaCorta(f.fecha)}</td>${cols.slice(2).map(([k]) => `<td>${fmt(f[k])}</td>`).join('')}</tr>`).join('')
+      || `<tr><td colspan="${cols.length}" class="vacio">Todavía no hay publicaciones.</td></tr>`}</tbody></table>`;
+    el.querySelectorAll('th').forEach(th => th.onclick = () => { asc = th.dataset.k === orden ? !asc : false; orden = th.dataset.k; pintar(); });
+  };
   pintar();
 }
 
-fetch('data/instagram.json?' + Date.now()).then(r => r.json()).then(db => {
-  const c = db.cuenta || {}, h = db.historial || [], posts = Object.values(db.posts || {});
-  if (c.usuario) document.getElementById('titulo').textContent = '@' + c.usuario;
-  if (c.foto) { const f = document.getElementById('foto'); f.src = c.foto; f.hidden = false; }
-  document.getElementById('actualizado').textContent = c.actualizado ? 'Instagram · actualizado ' + new Date(c.actualizado).toLocaleString('es-AR', { dateStyle: 'medium', timeStyle: 'short' }) : 'Sin datos todavía. Se llena en la primera actualización.';
-  const suma = k => posts.reduce((s, p) => s + (ultimo(p)[k] || 0), 0);
-  const hoy = h.at(-1) || {}, antes = h.length > 1 ? h[Math.max(0, h.length - 8)] : null;
-  const delta = antes ? (hoy.seguidores - antes.seguidores) : null;
-  const tiles = [
-    ['Seguidores', hoy.seguidores, delta != null ? `<span class="d ${delta >= 0 ? 'up' : 'down'}">${delta >= 0 ? '▲ +' : '▼ '}${fmt(delta)} desde ${fechaCorta(antes.fecha)}</span>` : ''],
-    ['Vistas totales', suma('vistas')], ['Likes', suma('likes')], ['Comentarios', suma('comentarios')],
-    ['Guardados', suma('guardados')], ['Compartidos', suma('compartidos')],
-  ];
-  document.getElementById('tiles').innerHTML = tiles.map(([l, v, extra]) => `<div class="card tile"><div class="l">${l}</div><div class="v">${fmt(v)}</div>${extra || ''}</div>`).join('');
-  lineChart(document.getElementById('g-seg'), h.map(x => ({ x: x.fecha, y: x.seguidores })));
-  const recientes = posts.sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 12);
-  barChart(document.getElementById('g-vistas'), recientes.map(p => ({ n: p.texto || p.tipo, v: ultimo(p).vistas, f: p.fecha })));
-  tabla(posts);
-}).catch(() => { document.getElementById('actualizado').textContent = 'No se pudieron cargar los datos.'; });
+const tile = (l, v, extra = '') => `<div class="card tile"><div class="l">${l}</div><div class="v">${fmt(v)}</div>${extra}</div>`;
+
+function vistaRed(key) {
+  const r = REDES[key], db = DATOS[key], el = document.getElementById('vista');
+  if (!hay(db)) { el.innerHTML = `<div class="card pronto"><div class="big">${r.emoji}</div><h2>${r.nombre} todavía no está conectado</h2><div class="sub">Cuando lo conectemos, acá aparecen seguidores, vistas y comentarios de cada video.</div></div>`; return; }
+  const h = db.historial || [], hoy = h.at(-1) || {}, antes = h.length > 1 ? h[Math.max(0, h.length - 8)] : null, delta = antes ? hoy.seguidores - antes.seguidores : null;
+  const ps = posts(db);
+  el.innerHTML = `<section class="tiles">${[
+    tile('Seguidores', hoy.seguidores, delta != null ? `<span class="d ${delta >= 0 ? 'up' : 'down'}">${delta >= 0 ? '▲ +' : '▼ '}${fmt(delta)} desde ${fechaCorta(antes.fecha)}</span>` : ''),
+    tile('Vistas totales', suma(db, 'vistas')), tile('Likes', suma(db, 'likes')), tile('Comentarios', suma(db, 'comentarios')),
+    ...(ps.some(p => ultimo(p).guardados != null) ? [tile('Guardados', suma(db, 'guardados'))] : []),
+    ...(ps.some(p => ultimo(p).compartidos != null) ? [tile('Compartidos', suma(db, 'compartidos'))] : []),
+  ].join('')}</section>
+  <section class="grid2"><div class="card"><h2>Seguidores</h2><div id="g1"></div></div><div class="card"><h2>Vistas por video (últimos 12)</h2><div id="g2"></div></div></section>
+  <section class="card"><h2>Todos los videos <span class="sub">· tocá una columna para ordenar</span></h2><div class="scroll" id="t1"></div></section>`;
+  lineChart(document.getElementById('g1'), h.map(x => ({ x: x.fecha, y: x.seguidores })), r.c);
+  const rec = [...ps].sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 12);
+  barChart(document.getElementById('g2'), rec.map(p => ({ n: p.texto || p.tipo, v: ultimo(p).vistas, f: p.fecha })), r.c);
+  tabla(document.getElementById('t1'), ps);
+}
+
+function vistaResumen() {
+  const el = document.getElementById('vista'), conectadas = Object.keys(REDES).filter(k => hay(DATOS[k]));
+  const totSeg = conectadas.reduce((s, k) => s + ((DATOS[k].historial || []).at(-1)?.seguidores || 0), 0);
+  const tot = k => conectadas.reduce((s, r) => s + suma(DATOS[r], k), 0);
+  const top = conectadas.flatMap(k => posts(DATOS[k]).map(p => ({ n: p.texto || p.tipo, v: ultimo(p).vistas, f: p.fecha, color: REDES[k].c, red: REDES[k].nombre })))
+    .sort((a, b) => (b.v || 0) - (a.v || 0)).slice(0, 8);
+  el.innerHTML = `<section class="tiles">${tile('Seguidores (todas las redes)', totSeg)}${tile('Vistas totales', tot('vistas'))}${tile('Likes', tot('likes'))}${tile('Comentarios', tot('comentarios'))}</section>
+  <section class="redes">${Object.entries(REDES).map(([k, r]) => { const db = DATOS[k], ok = hay(db);
+    return `<div class="red" data-k="${k}" style="--g:${r.g}"><div class="n">${r.emoji} ${r.nombre}${ok && db.cuenta.usuario ? `<span class="sub">@${esc(db.cuenta.usuario)}</span>` : ''}</div>${ok
+      ? `<div class="row"><div><div class="v">${fmt((db.historial || []).at(-1)?.seguidores)}</div><div class="l">seguidores</div></div><div><div class="v">${fmt(suma(db, 'vistas'))}</div><div class="l">vistas</div></div><div><div class="v">${fmt(posts(db).length)}</div><div class="l">videos</div></div></div>`
+      : '<div class="sub">Sin conectar todavía</div>'}</div>`; }).join('')}</section>
+  <section class="card"><h2>Videos con más vistas</h2><div id="g3"></div></section>`;
+  el.querySelectorAll('.red').forEach(d => d.onclick = () => ir(d.dataset.k));
+  barChart(document.getElementById('g3'), top, RESUMEN.c);
+}
+
+function ir(key) {
+  const r = key === 'resumen' ? RESUMEN : REDES[key];
+  document.documentElement.style.setProperty('--c', r.c); document.documentElement.style.setProperty('--g', r.g);
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.k === key));
+  key === 'resumen' ? vistaResumen() : vistaRed(key);
+  history.replaceState(null, '', '#' + key);
+}
+
+document.getElementById('nav').innerHTML = [['resumen', RESUMEN], ...Object.entries(REDES)].map(([k, r]) => `<button data-k="${k}" style="--c:${r.c};--g:${r.g}"><span class="dot"></span>${r.nombre}</button>`).join('');
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => ir(b.dataset.k));
+
+Promise.all(Object.keys(REDES).map(k => fetch(`data/${k}.json?${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null).then(j => DATOS[k] = j))).then(() => {
+  const fechas = Object.values(DATOS).filter(hay).map(d => d.cuenta.actualizado).sort();
+  document.getElementById('actualizado').textContent = fechas.length ? 'Actualizado ' + new Date(fechas.at(-1)).toLocaleString('es-AR', { dateStyle: 'medium', timeStyle: 'short' }) : 'Sin datos todavía.';
+  const h = location.hash.slice(1); ir(REDES[h] || h === 'resumen' ? h : 'resumen');
+});
 </script>
 </body>
 </html>
