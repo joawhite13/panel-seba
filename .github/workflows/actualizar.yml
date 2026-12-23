@@ -20,7 +20,7 @@ jobs:
         continue-on-error: true
       - name: YouTube
         env:
-          YT_KEY: ${{ secrets.YT_KEY }}
+          YT_KEY: ${{ secrets.YT_KEY || secrets.YT_TOKEN }}
         run: node scripts/youtube.mjs
         continue-on-error: true
       - name: Guardar datos
