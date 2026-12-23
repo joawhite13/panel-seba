@@ -22,11 +22,17 @@ const { size } = await stat(VIDEO);
 console.log(`Instagram listo: cuenta ${IG}, permiso de publicar OK, video ${(size / 1e6).toFixed(1)} MB.`);
 if (MODO !== 'publicar') process.exit(0);
 
-const c = await api(`/${IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: TEXTO, share_to_feed: 'true' }, 'POST');
-const up = await fetch(c.uri || `https://rupload.facebook.com/ig-api-upload/${V}/${c.id}`, {
-  method: 'POST', headers: { Authorization: 'OAuth ' + TOKEN, offset: '0', file_size: String(size) }, body: await readFile(VIDEO),
-});
-if (!up.ok) throw new Error('Subida a Instagram falló: ' + await up.text());
+// Si hay una URL pública del video, Instagram lo baja de ahí (más confiable); si no, se sube el archivo.
+let c;
+if (process.env.VIDEO_URL) {
+  c = await api(`/${IG}/media`, { media_type: 'REELS', video_url: process.env.VIDEO_URL, caption: TEXTO, share_to_feed: 'true' }, 'POST');
+} else {
+  c = await api(`/${IG}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: TEXTO, share_to_feed: 'true' }, 'POST');
+  const up = await fetch(c.uri || `https://rupload.facebook.com/ig-api-upload/${V}/${c.id}`, {
+    method: 'POST', headers: { Authorization: 'OAuth ' + TOKEN, offset: '0', file_size: String(size), 'Content-Type': 'application/octet-stream' }, body: await readFile(VIDEO),
+  });
+  if (!up.ok) throw new Error('Subida a Instagram falló: ' + await up.text());
+}
 for (let i = 0; i < 60; i++) {
   const s = await api(`/${c.id}`, { fields: 'status_code,status' });
   if (s.status_code === 'FINISHED') break;

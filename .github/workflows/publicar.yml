@@ -47,6 +47,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           TEXTO: ${{ inputs.texto_instagram }}
+          VIDEO_URL: https://raw.githubusercontent.com/${{ github.repository }}/videos/${{ inputs.video }}
           MODO: ${{ inputs.modo }}
         run: node scripts/publicar/instagram.mjs /tmp/video.mp4 "$MODO"
       - name: TikTok
