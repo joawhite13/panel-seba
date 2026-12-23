@@ -1,1 +1,17 @@
-{ "cuenta": {}, "historial": [], "posts": {} }
+{
+ "cuenta": {
+  "usuario": "curiosidades.conseba",
+  "nombre": "curiosidadesconseba",
+  "foto": "https://scontent-dfw5-3.xx.fbcdn.net/v/t51.82787-15/977497818_17908595397416016_6810860602710248259_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qM09uZFYZhMQ7kNvwGusSVQ&_nc_oc=AdrxebmBB9ONf7iR3KetVtkmhKUjJ8bT13RXz-y8PVaAEt-HRdyo2LMsIv1hBp45zts&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&edm=AJ-jyNUEAAAA&_nc_gid=CZr1PkywgjlaKmNdYpITIA&oh=00_AQWIF6ystCyAP8bMCHhUVVbCFycAXu8SS7fpW71xDjl74w&oe=6B31B9A5",
+  "actualizado": "2026-12-23T14:54:33.566Z"
+ },
+ "historial": [
+  {
+   "fecha": "2026-12-23",
+   "seguidores": 0,
+   "siguiendo": 0,
+   "publicaciones": 0
+  }
+ ],
+ "posts": {}
+}
