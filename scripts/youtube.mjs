@@ -29,7 +29,9 @@ db.historial.push({ fecha: hoy, seguidores: Number(canal.statistics.subscriberCo
 const ids = [];
 let token = '';
 do {
-  const r = await get('playlistItems', { part: 'contentDetails', playlistId: canal.contentDetails.relatedPlaylists.uploads, maxResults: 50, ...(token && { pageToken: token }) });
+  // Un canal sin videos todavía no tiene lista de subidas: lo tomamos como 0 videos.
+  const r = await get('playlistItems', { part: 'contentDetails', playlistId: canal.contentDetails.relatedPlaylists.uploads, maxResults: 50, ...(token && { pageToken: token }) })
+    .catch(e => { if (/cannot be found/.test(e.message)) return { items: [] }; throw e; });
   ids.push(...r.items.map(i => i.contentDetails.videoId));
   token = r.nextPageToken || '';
 } while (token && ids.length < 500);
