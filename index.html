@@ -176,7 +176,7 @@ function vistaResumen() {
   barChart(document.getElementById('g3'), top, RESUMEN.c);
 }
 
-function ir(key) {
+var ir = function (key) {
   const r = key === 'resumen' ? RESUMEN : REDES[key];
   document.documentElement.style.setProperty('--c', r.c); document.documentElement.style.setProperty('--g', r.g);
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.k === key));
@@ -187,11 +187,29 @@ function ir(key) {
 document.getElementById('nav').innerHTML = [['resumen', RESUMEN], ...Object.entries(REDES)].map(([k, r]) => `<button data-k="${k}" style="--c:${r.c};--g:${r.g}"><span class="dot"></span>${r.nombre}</button>`).join('');
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => ir(b.dataset.k));
 
-Promise.all(Object.keys(REDES).map(k => fetch(`data/${k}.json?${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null).then(j => DATOS[k] = j))).then(() => {
+let actual = null;
+const hace = d => { const m = Math.round((Date.now() - d) / 60000); return m < 1 ? 'recién' : m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : `hace ${Math.round(m / 1440)} d`; };
+function pintarHora() {
   const fechas = Object.values(DATOS).filter(hay).map(d => d.cuenta.actualizado).sort();
-  document.getElementById('actualizado').textContent = fechas.length ? 'Actualizado ' + new Date(fechas.at(-1)).toLocaleString('es-AR', { dateStyle: 'medium', timeStyle: 'short' }) : 'Sin datos todavía.';
-  const h = location.hash.slice(1); ir(REDES[h] || h === 'resumen' ? h : 'resumen');
-});
+  const el = document.getElementById('actualizado');
+  if (!fechas.length) { el.textContent = 'Sin datos todavía.'; return; }
+  const f = new Date(fechas.at(-1));
+  el.textContent = `Actualizado ${f.toLocaleString('es-AR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })} (${hace(f)}) · se actualiza cada hora`;
+}
+async function cargar() {
+  await Promise.all(Object.keys(REDES).map(k => fetch(`data/${k}.json?${Date.now()}`, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null).then(j => DATOS[k] = j)));
+  pintarHora();
+  if (!actual) { const h = location.hash.slice(1); actual = REDES[h] || h === 'resumen' ? h : 'resumen'; }
+  ir(actual);
+}
+const irOriginal = ir;
+ir = key => { actual = key; irOriginal(key); };
+cargar();
+// Al volver a abrir la app (o cada 5 minutos con la app abierta) trae los datos nuevos.
+document.addEventListener('visibilitychange', () => { if (!document.hidden) cargar(); });
+window.addEventListener('pageshow', e => { if (e.persisted) cargar(); });
+setInterval(() => { if (!document.hidden) cargar(); }, 5 * 60000);
+setInterval(pintarHora, 60000);
 </script>
 </body>
 </html>

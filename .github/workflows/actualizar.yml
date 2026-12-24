@@ -1,7 +1,7 @@
 name: Actualizar métricas
 on:
   schedule:
-    - cron: '0 10,22 * * *'   # 7:00 y 19:00 hora Argentina
+    - cron: '17 * * * *'   # cada hora (GitHub puede demorar algunos minutos)
   workflow_dispatch: {}
 permissions:
   contents: write
