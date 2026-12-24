@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "curiosidadesconseba",
   "nombre": "curiosidadesconseba",
-  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=fce956e5&x-expires=1798250400&x-signature=0hVNcNIqlHWjByftyHQagcaUTes%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
-  "actualizado": "2026-12-24T02:12:49.779Z"
+  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=ccf14ed4&x-expires=1798300800&x-signature=huLmaxdiDEprVt3Zn9he2%2FxLT%2FU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+  "actualizado": "2026-12-24T16:59:46.902Z"
  },
  "historial": [
   {
@@ -14,8 +14,8 @@
   },
   {
    "fecha": "2026-12-24",
-   "seguidores": 0,
-   "likesTotales": 19,
+   "seguidores": 1,
+   "likesTotales": 21,
    "publicaciones": 1
   }
  ],
@@ -24,8 +24,8 @@
    "historial": [
     {
      "fecha": "2026-12-24",
-     "vistas": 372,
-     "likes": 19,
+     "vistas": 417,
+     "likes": 21,
      "comentarios": 1,
      "compartidos": 0
     }
@@ -34,7 +34,7 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722629737863990580?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-23T22:27:44.000Z",
-   "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_1f9eab9e&x-expires=1798164000&x-signature=Vg0yKt1lPTnQVAXa0cd38lryaVY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_35c90088&x-expires=1798214400&x-signature=fcbl3BhFIyp6jFQSRtqSr%2FBjYYU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   }
  }
 }
