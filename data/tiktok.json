@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "curiosidadesconseba",
   "nombre": "curiosidadesconseba",
-  "foto": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=e15580a5&x-expires=1798311600&x-signature=2Un48o1Pkf0wd%2Bv7StBTwYCr7wI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
-  "actualizado": "2026-12-24T19:47:05.858Z"
+  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=2008b8f3&x-expires=1798318800&x-signature=5PzSQARciVO8ixCBwGOXZ8rc75s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+  "actualizado": "2026-12-24T21:28:01.022Z"
  },
  "historial": [
   {
@@ -15,7 +15,7 @@
   {
    "fecha": "2026-12-24",
    "seguidores": 1,
-   "likesTotales": 44,
+   "likesTotales": 49,
    "publicaciones": 2
   }
  ],
@@ -34,14 +34,14 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722629737863990580?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-23T22:27:44.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_df37f9d7&x-expires=1798225200&x-signature=sSEOyxGY5ov37e%2B2%2Br3FnlqPkKE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0ebace56&x-expires=1798232400&x-signature=xZniFIQhgR8LBTvHYLlTbuiY45E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   },
   "7722939106522582273": {
    "historial": [
     {
      "fecha": "2026-12-24",
-     "vistas": 435,
-     "likes": 23,
+     "vistas": 510,
+     "likes": 28,
      "comentarios": 1,
      "compartidos": 0
     }
@@ -50,7 +50,7 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722939106522582273?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-24T18:28:14.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_7e2f20c4&x-expires=1798225200&x-signature=%2BxQ1qDUn4GhnfsI9u7%2BjM%2FAqMsY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_380cd2d5&x-expires=1798232400&x-signature=C%2FLxnFTWW5bXsSl%2B8OX4TWVQiyU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   }
  }
 }
