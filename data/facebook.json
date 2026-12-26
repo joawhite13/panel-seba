@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=XVsihM3BDpwQ7kNvwE-nF1E&_nc_oc=AdrdV_Mb_EZRrInPaYeF3gJ6jKVjgZGVA25uQ6kORfvU6nkyLAh5G2zI8LTUSnsXTa4&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AJdBtusEAAAA&_nc_gid=uelADSb6yLmSVTnThYDT-Q&_nc_tpa=Q5bMBQKVsIHNHWxIrw1pJOMeXXi4UTCjZuaW8aCDgJYgqDhjO8JA1FZ6BC9xmcN3_AJtnfJCmXYUKooLlQ&oh=00_AQWfyevozfLHsFYuZ7-x4qed_DONOAuv3ebsbgIhUSOKXA&oe=6B352814",
-  "actualizado": "2026-12-26T04:47:31.389Z"
+  "foto": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=XVsihM3BDpwQ7kNvwHwRHBr&_nc_oc=AdpBM7oOWY86U2wsxq4TTxnKBrcoKk7mYnj0nptt9cae7pxbYqzqNA8O97A2jPLtccE&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&edm=AJdBtusEAAAA&_nc_gid=wIfi_A4NFiYXnLvUPVl2IA&_nc_tpa=Q5bMBQK_QuN7RjOmOrGnMTX4xXWUHMxFIQkgZcS_Yos3i0FIsR_hd4hTTnoF486ALitfrksCjAS-s8vKZQ&oh=00_AQWJs0iFk2guSXAWTEfw0M7TCOfyyE2s01IHjRUnfVHw7w&oe=6B356054",
+  "actualizado": "2026-12-26T10:08:38.911Z"
  },
  "historial": [
   {
@@ -86,9 +86,9 @@
    "historial": [
     {
      "fecha": "2026-12-26",
-     "vistas": 8,
+     "vistas": 203,
      "alcance": null,
-     "likes": 0,
+     "likes": 1,
      "comentarios": 0
     }
    ],

@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=98358487&x-expires=1798430400&x-signature=mce516BTLKTvcuo9BVlc%2BI0eDZ4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
-  "actualizado": "2026-12-26T04:47:34.423Z"
+  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=7a9840c8&x-expires=1798452000&x-signature=Jqni4Ntev0wZXerLZtkpFZuKdrI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+  "actualizado": "2026-12-26T10:08:41.458Z"
  },
  "historial": [
   {
@@ -26,8 +26,8 @@
   },
   {
    "fecha": "2026-12-26",
-   "seguidores": 1,
-   "likesTotales": 56,
+   "seguidores": 2,
+   "likesTotales": 123,
    "publicaciones": 3
   }
  ],
@@ -50,7 +50,7 @@
     },
     {
      "fecha": "2026-12-26",
-     "vistas": 420,
+     "vistas": 421,
      "likes": 21,
      "comentarios": 1,
      "compartidos": 0
@@ -60,7 +60,7 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722629737863990580?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-23T22:27:44.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_37e83535&x-expires=1798344000&x-signature=fyNOufUDFYOpk%2FtMzeKcPLs4dMc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_572af905&x-expires=1798365600&x-signature=I%2F6dzdEhYdgZX0gqP2bid4fIGzY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   },
   "7722939106522582273": {
    "historial": [
@@ -80,7 +80,7 @@
     },
     {
      "fecha": "2026-12-26",
-     "vistas": 531,
+     "vistas": 532,
      "likes": 30,
      "comentarios": 1,
      "compartidos": 0
@@ -90,23 +90,23 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722939106522582273?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-24T18:28:14.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_66985062&x-expires=1798344000&x-signature=ZeRQkI8n40HxLXkjDhjwucS%2B%2BOY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ec515464&x-expires=1798365600&x-signature=7Kbbk98ceBEdUYPYAYkO1ShaqRs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   },
   "7723464676591357185": {
    "historial": [
     {
      "fecha": "2026-12-26",
-     "vistas": 36,
-     "likes": 5,
-     "comentarios": 0,
-     "compartidos": 0
+     "vistas": 969,
+     "likes": 72,
+     "comentarios": 1,
+     "compartidos": 1
     }
    ],
    "texto": "Mandáselo al que abre la heladera cada cinco minutos a ver si apareció algo nuevo 👀 #fisica #ciencia #curiosidades #apr",
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7723464676591357185?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-26T04:27:46.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQvcwiAIuB14lKCEQwy2Auk6IfALvaAi1HII6C~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_9eafaf74&x-expires=1798344000&x-signature=O9l4haxGFcv6BJtYENbprkuIc68%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQvcwiAIuB14lKCEQwy2Auk6IfALvaAi1HII6C~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ad187e3b&x-expires=1798365600&x-signature=vmTkwyirVzOf93DiUORf1Qf4P2M%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   }
  }
 }
