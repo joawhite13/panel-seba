@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=7a9840c8&x-expires=1798452000&x-signature=Jqni4Ntev0wZXerLZtkpFZuKdrI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
-  "actualizado": "2026-12-26T10:08:41.458Z"
+  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=40faae8e&x-expires=1798473600&x-signature=1azOBLhENRxjnfKJAszr6P3l4tA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=sg1",
+  "actualizado": "2026-12-26T16:27:55.640Z"
  },
  "historial": [
   {
@@ -27,7 +27,7 @@
   {
    "fecha": "2026-12-26",
    "seguidores": 2,
-   "likesTotales": 123,
+   "likesTotales": 133,
    "publicaciones": 3
   }
  ],
@@ -60,7 +60,7 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722629737863990580?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-23T22:27:44.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_572af905&x-expires=1798365600&x-signature=I%2F6dzdEhYdgZX0gqP2bid4fIGzY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_5c96411a&x-expires=1798387200&x-signature=2qOWy3CFM5lCWwgo4rYEGf3VSig%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   },
   "7722939106522582273": {
    "historial": [
@@ -90,14 +90,14 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722939106522582273?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-24T18:28:14.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ec515464&x-expires=1798365600&x-signature=7Kbbk98ceBEdUYPYAYkO1ShaqRs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ed761c00&x-expires=1798387200&x-signature=ORX1g58oWPz8zlUoh%2FLVf4lnXEs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video"
   },
   "7723464676591357185": {
    "historial": [
     {
      "fecha": "2026-12-26",
-     "vistas": 969,
-     "likes": 72,
+     "vistas": 1177,
+     "likes": 82,
      "comentarios": 1,
      "compartidos": 1
     }
@@ -106,7 +106,7 @@
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7723464676591357185?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-26T04:27:46.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQvcwiAIuB14lKCEQwy2Auk6IfALvaAi1HII6C~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ad187e3b&x-expires=1798365600&x-signature=vmTkwyirVzOf93DiUORf1Qf4P2M%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQvcwiAIuB14lKCEQwy2Auk6IfALvaAi1HII6C~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_23668fdf&x-expires=1798387200&x-signature=VeOUmsgJvFLnp0sVnW7znZgQjDQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my3&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   }
  }
 }
