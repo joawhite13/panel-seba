@@ -18,6 +18,9 @@ on:
       texto_instagram:
         description: 'Texto del Reel de Instagram y Facebook (con hashtags)'
         required: false
+      texto_facebook:
+        description: 'Texto de Facebook (si queda vacío usa el de Instagram)'
+        required: false
       titulo_youtube:
         description: 'Título del Short'
         required: false
@@ -55,7 +58,7 @@ jobs:
         continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          TEXTO: ${{ inputs.texto_instagram }}
+          TEXTO: ${{ inputs.texto_facebook || inputs.texto_instagram }}
           MODO: ${{ inputs.modo }}
           VIDEO_URL: https://raw.githubusercontent.com/${{ github.repository }}/videos/${{ inputs.video }}
         run: node scripts/publicar/facebook.mjs /tmp/video.mp4 "$MODO"
