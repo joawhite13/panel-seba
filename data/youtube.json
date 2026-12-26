@@ -3,7 +3,7 @@
   "usuario": "curiosidadesconseba-k1c",
   "nombre": "Curiosidades con Seba",
   "foto": "https://yt3.ggpht.com/tKehOvy9Ka6Ui3Yk7DKkIvBWkA5SrnpbVyIdZooGkdIYiDGLibe_F9pcJAQCko1ISII_okAJ=s88-c-k-c0x00ffffff-no-rj",
-  "actualizado": "2026-12-26T02:23:10.094Z"
+  "actualizado": "2026-12-26T04:47:32.968Z"
  },
  "historial": [
   {
@@ -28,7 +28,7 @@
    "fecha": "2026-12-26",
    "seguidores": 2,
    "vistasCanal": 2501,
-   "publicaciones": 2
+   "publicaciones": 3
   }
  ],
  "posts": {
@@ -91,6 +91,21 @@
    "link": "https://www.youtube.com/watch?v=ZjWEfixfq-g",
    "fecha": "2026-12-24T18:21:56Z",
    "miniatura": "https://i.ytimg.com/vi/ZjWEfixfq-g/mqdefault.jpg"
+  },
+  "vlKRIRA_U1U": {
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "vistas": 125,
+     "likes": 1,
+     "comentarios": 0
+    }
+   ],
+   "texto": "¿Por qué la heladera no te deja abrirla?",
+   "tipo": "Short",
+   "link": "https://www.youtube.com/watch?v=vlKRIRA_U1U",
+   "fecha": "2026-12-26T04:24:38Z",
+   "miniatura": "https://i.ytimg.com/vi/vlKRIRA_U1U/mqdefault.jpg"
   }
  }
 }

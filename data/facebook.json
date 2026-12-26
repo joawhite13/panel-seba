@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=XVsihM3BDpwQ7kNvwGa4wzE&_nc_oc=AdoA79uyIBmWrsPCUDNc5hX47RIoTFIOQYbKlo3EMXVk4-ddKmx43Scq-FFzZn_ohBs&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&edm=AJdBtusEAAAA&_nc_gid=144Hpb7ucOz-LQikd1zl9A&_nc_tpa=Q5bMBQIqHsGjtg7LJNlFXl9E7_ydb7zGuxTt2JVHagdDmnPTBwGgrGC9_a4KIvdAPmyznms5FSAQyI3IdQ&oh=00_AQVJZ05VzZtmY82Z6cdxoEvBrIW9VoYMSTPLJCT8g4kVMA&oe=6B34EFD4",
-  "actualizado": "2026-12-26T02:23:08.451Z"
+  "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=XVsihM3BDpwQ7kNvwE-nF1E&_nc_oc=AdrdV_Mb_EZRrInPaYeF3gJ6jKVjgZGVA25uQ6kORfvU6nkyLAh5G2zI8LTUSnsXTa4&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AJdBtusEAAAA&_nc_gid=uelADSb6yLmSVTnThYDT-Q&_nc_tpa=Q5bMBQKVsIHNHWxIrw1pJOMeXXi4UTCjZuaW8aCDgJYgqDhjO8JA1FZ6BC9xmcN3_AJtnfJCmXYUKooLlQ&oh=00_AQWfyevozfLHsFYuZ7-x4qed_DONOAuv3ebsbgIhUSOKXA&oe=6B352814",
+  "actualizado": "2026-12-26T04:47:31.389Z"
  },
  "historial": [
   {
@@ -71,7 +71,7 @@
     },
     {
      "fecha": "2026-12-26",
-     "vistas": 202,
+     "vistas": 203,
      "alcance": null,
      "likes": 1,
      "comentarios": 0
@@ -81,6 +81,21 @@
    "tipo": "Video",
    "link": "https://www.facebook.com/reel/2662926734131422/",
    "fecha": "2026-12-24T18:20:43+0000"
+  },
+  "1537453601597968": {
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "vistas": 8,
+     "alcance": null,
+     "likes": 0,
+     "comentarios": 0
+    }
+   ],
+   "texto": "Mandáselo al que abre la heladera cada cinco minutos a ver si apareció algo nuevo 👀",
+   "tipo": "Video",
+   "link": "https://www.facebook.com/reel/1537453601597968/",
+   "fecha": "2026-12-26T04:23:33+0000"
   }
  }
 }
