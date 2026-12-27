@@ -1,0 +1,30 @@
+name: Editar texto
+on:
+  workflow_dispatch:
+    inputs:
+      red:
+        type: choice
+        options: [facebook, youtube]
+      id:
+        required: true
+      texto:
+        required: true
+      titulo:
+        required: false
+jobs:
+  editar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          RED: ${{ inputs.red }}
+          ID: ${{ inputs.id }}
+          TEXTO: ${{ inputs.texto }}
+          TITULO: ${{ inputs.titulo }}
+        run: node scripts/editar.mjs
