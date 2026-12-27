@@ -3,7 +3,7 @@
   "usuario": "curiosidadesconseba-k1c",
   "nombre": "Curiosidades con Seba",
   "foto": "https://yt3.ggpht.com/tKehOvy9Ka6Ui3Yk7DKkIvBWkA5SrnpbVyIdZooGkdIYiDGLibe_F9pcJAQCko1ISII_okAJ=s88-c-k-c0x00ffffff-no-rj",
-  "actualizado": "2026-12-26T20:56:34.824Z"
+  "actualizado": "2026-12-27T00:53:18.015Z"
  },
  "historial": [
   {
@@ -27,6 +27,12 @@
   {
    "fecha": "2026-12-26",
    "seguidores": 3,
+   "vistasCanal": 2504,
+   "publicaciones": 3
+  },
+  {
+   "fecha": "2026-12-27",
+   "seguidores": 4,
    "vistasCanal": 2504,
    "publicaciones": 3
   }
@@ -57,6 +63,12 @@
      "vistas": 1237,
      "likes": 10,
      "comentarios": 0
+    },
+    {
+     "fecha": "2026-12-27",
+     "vistas": 1237,
+     "likes": 10,
+     "comentarios": 0
     }
    ],
    "texto": "¿Por qué te vas para adelante cuando el colectivo frena?",
@@ -84,6 +96,12 @@
      "vistas": 1265,
      "likes": 12,
      "comentarios": 0
+    },
+    {
+     "fecha": "2026-12-27",
+     "vistas": 1267,
+     "likes": 12,
+     "comentarios": 0
     }
    ],
    "texto": "¿Por qué te abraza la cortina de la ducha?",
@@ -97,6 +115,12 @@
     {
      "fecha": "2026-12-26",
      "vistas": 1186,
+     "likes": 15,
+     "comentarios": 0
+    },
+    {
+     "fecha": "2026-12-27",
+     "vistas": 1226,
      "likes": 15,
      "comentarios": 0
     }
