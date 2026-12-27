@@ -3,7 +3,7 @@
   "usuario": "curiosidadesconseba-k1c",
   "nombre": "Curiosidades con Seba",
   "foto": "https://yt3.ggpht.com/tKehOvy9Ka6Ui3Yk7DKkIvBWkA5SrnpbVyIdZooGkdIYiDGLibe_F9pcJAQCko1ISII_okAJ=s88-c-k-c0x00ffffff-no-rj",
-  "actualizado": "2026-12-27T02:49:12.724Z"
+  "actualizado": "2026-12-27T07:19:39.794Z"
  },
  "historial": [
   {
@@ -32,9 +32,9 @@
   },
   {
    "fecha": "2026-12-27",
-   "seguidores": 4,
-   "vistasCanal": 2504,
-   "publicaciones": 3
+   "seguidores": 5,
+   "vistasCanal": 3733,
+   "publicaciones": 4
   }
  ],
  "posts": {
@@ -120,8 +120,8 @@
     },
     {
      "fecha": "2026-12-27",
-     "vistas": 1226,
-     "likes": 15,
+     "vistas": 1258,
+     "likes": 16,
      "comentarios": 0
     }
    ],
@@ -130,6 +130,21 @@
    "link": "https://www.youtube.com/watch?v=vlKRIRA_U1U",
    "fecha": "2026-12-26T04:24:38Z",
    "miniatura": "https://i.ytimg.com/vi/vlKRIRA_U1U/mqdefault.jpg"
+  },
+  "5N8kNgUaZ7U": {
+   "historial": [
+    {
+     "fecha": "2026-12-27",
+     "vistas": 1076,
+     "likes": 20,
+     "comentarios": 0
+    }
+   ],
+   "texto": "¿Por qué cantás tan bien en la ducha?",
+   "tipo": "Short",
+   "link": "https://www.youtube.com/watch?v=5N8kNgUaZ7U",
+   "fecha": "2026-12-27T02:49:11Z",
+   "miniatura": "https://i.ytimg.com/vi/5N8kNgUaZ7U/mqdefault.jpg"
   }
  }
 }
