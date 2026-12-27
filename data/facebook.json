@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=XVsihM3BDpwQ7kNvwH3mFe2&_nc_oc=Adpio-09crCp_3kj2f_agDLzabj2gHRPr11J4A_KWJt-yAQs01Pn3UdLkwth0By359Q&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&edm=AJdBtusEAAAA&_nc_gid=I-Slz_I67j-PxRH1cinL4w&_nc_tpa=Q5bMBQIy4G59ZepIc4yhiJ3LC4ORP1VPuA6o9cP284js5vQqSRpGQetu_OWn2jpsp3q1UGYgcuRRw31ACA&oh=00_AQagZQJSpqemUyqZQVzDgeVslfl2ors_KD2GHBWaUK3ipw&oe=6B364154",
-  "actualizado": "2026-12-27T00:53:16.340Z"
+  "foto": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=XVsihM3BDpwQ7kNvwHLRxX8&_nc_oc=AdqPbLvsVr-sasydtl33Ii5qwp3rXpK2hdCnP4IxuE1LKH5sxybE_UPcS30Rf3ttscM&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&edm=AJdBtusEAAAA&_nc_gid=5tzONw1wbKmMWQj8LWfzdg&_nc_tpa=Q5bMBQJUd2EBCiNol0dq_X24Rk8F3haFiTKLatECUG_3sCNvIVeAjuQGDlJv6YTd_UJq5PATWL9e6iSP_Q&oh=00_AQalOMmuzqCSKPCrQ_IjpJHwnp9C77U0EJlTMeS4GOEfSw&oe=6B364154",
+  "actualizado": "2026-12-27T02:49:10.505Z"
  },
  "historial": [
   {
@@ -121,6 +121,21 @@
    "tipo": "Video",
    "link": "https://www.facebook.com/reel/1537453601597968/",
    "fecha": "2026-12-26T04:23:33+0000"
+  },
+  "1170381255874301": {
+   "historial": [
+    {
+     "fecha": "2026-12-27",
+     "vistas": 0,
+     "alcance": null,
+     "likes": 0,
+     "comentarios": 0
+    }
+   ],
+   "texto": "Mandáselo al que da un recital cada vez que se baña 🎤",
+   "tipo": "Video",
+   "link": "https://www.facebook.com/reel/1170381255874301/",
+   "fecha": "2026-12-27T02:48:00+0000"
   }
  }
 }
