@@ -3,7 +3,7 @@
   "usuario": "curiosidadesconseba-k1c",
   "nombre": "Curiosidades con Seba",
   "foto": "https://yt3.ggpht.com/tKehOvy9Ka6Ui3Yk7DKkIvBWkA5SrnpbVyIdZooGkdIYiDGLibe_F9pcJAQCko1ISII_okAJ=s88-c-k-c0x00ffffff-no-rj",
-  "actualizado": "2026-12-27T20:42:26.467Z"
+  "actualizado": "2026-12-28T01:14:19.415Z"
  },
  "historial": [
   {
@@ -33,6 +33,12 @@
   {
    "fecha": "2026-12-27",
    "seguidores": 5,
+   "vistasCanal": 3768,
+   "publicaciones": 4
+  },
+  {
+   "fecha": "2026-12-28",
+   "seguidores": 6,
    "vistasCanal": 3768,
    "publicaciones": 4
   }
@@ -69,6 +75,12 @@
      "vistas": 1239,
      "likes": 10,
      "comentarios": 0
+    },
+    {
+     "fecha": "2026-12-28",
+     "vistas": 1239,
+     "likes": 10,
+     "comentarios": 0
     }
    ],
    "texto": "¿Por qué te vas para adelante cuando el colectivo frena?",
@@ -102,6 +114,12 @@
      "vistas": 1267,
      "likes": 12,
      "comentarios": 0
+    },
+    {
+     "fecha": "2026-12-28",
+     "vistas": 1267,
+     "likes": 12,
+     "comentarios": 0
     }
    ],
    "texto": "¿Por qué te abraza la cortina de la ducha?",
@@ -123,6 +141,12 @@
      "vistas": 1262,
      "likes": 16,
      "comentarios": 0
+    },
+    {
+     "fecha": "2026-12-28",
+     "vistas": 1263,
+     "likes": 16,
+     "comentarios": 0
     }
    ],
    "texto": "¿Por qué la heladera no te deja abrirla?",
@@ -137,6 +161,12 @@
      "fecha": "2026-12-27",
      "vistas": 1092,
      "likes": 20,
+     "comentarios": 0
+    },
+    {
+     "fecha": "2026-12-28",
+     "vistas": 1097,
+     "likes": 22,
      "comentarios": 0
     }
    ],
