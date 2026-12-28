@@ -15,4 +15,4 @@ jobs:
       - env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IDS: ${{ inputs.ids }}
-        run: node scripts/diag-facebook.mjs
+        run: node scripts/diag-token.mjs; node scripts/diag-facebook.mjs
