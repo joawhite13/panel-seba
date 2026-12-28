@@ -3,7 +3,7 @@
   "usuario": "curiosidadesconseba-k1c",
   "nombre": "Curiosidades con Seba",
   "foto": "https://yt3.ggpht.com/tKehOvy9Ka6Ui3Yk7DKkIvBWkA5SrnpbVyIdZooGkdIYiDGLibe_F9pcJAQCko1ISII_okAJ=s88-c-k-c0x00ffffff-no-rj",
-  "actualizado": "2026-12-28T21:33:30.534Z"
+  "actualizado": "2026-12-28T23:54:40.131Z"
  },
  "historial": [
   {
@@ -40,7 +40,7 @@
    "fecha": "2026-12-28",
    "seguidores": 5,
    "vistasCanal": 5138,
-   "publicaciones": 4
+   "publicaciones": 5
   }
  ],
  "posts": {
@@ -144,7 +144,7 @@
     },
     {
      "fecha": "2026-12-28",
-     "vistas": 1268,
+     "vistas": 1265,
      "likes": 16,
      "comentarios": 0
     }
@@ -175,6 +175,21 @@
    "link": "https://www.youtube.com/watch?v=5N8kNgUaZ7U",
    "fecha": "2026-12-27T02:49:11Z",
    "miniatura": "https://i.ytimg.com/vi/5N8kNgUaZ7U/mqdefault.jpg"
+  },
+  "I-2bIbHrQVI": {
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "vistas": 784,
+     "likes": 13,
+     "comentarios": 0
+    }
+   ],
+   "texto": "¿Por qué la tostada cae del lado de la manteca?",
+   "tipo": "Short",
+   "link": "https://www.youtube.com/watch?v=I-2bIbHrQVI",
+   "fecha": "2026-12-28T21:33:31Z",
+   "miniatura": "https://i.ytimg.com/vi/I-2bIbHrQVI/mqdefault.jpg"
   }
  }
 }
