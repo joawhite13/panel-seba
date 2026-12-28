@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lMHyPKgPzMMQ7kNvwEpD86l&_nc_oc=AdreiMr0fEoxmyV8y0mC1fdFMWpjzSDkR7Xe5JT8AEIYWCkvmz6tcOzG3wk3sluEOlg&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&edm=AJdBtusEAAAA&_nc_gid=4NtrSk-YFsVhdzNwrSrlXA&_nc_tpa=Q5bMBQIeiWuSddQDdfYX4HBib7nOsCDlRJckT7H_ACfi_r0VHKtPJVPZrr6o1GDNTfDPicgLzfQwBL-9Gg&oh=00_AQb5WyZLEB4NbL49pRbt_G5RzsquOPBBy31Gvol09Vl1OQ&oe=6B38E454",
-  "actualizado": "2026-12-28T23:54:38.445Z"
+  "foto": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=lMHyPKgPzMMQ7kNvwHTwzZe&_nc_oc=AdqLYH1dkdzxSDztAd3hAOqEcqyww_GiWB9udOJ-YRAWHLQUm8aClScEcwaonBHnZ8o&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AJdBtusEAAAA&_nc_gid=EvltV-Oun1CBE1zqY6n6oQ&_nc_tpa=Q5bMBQII5z8BZx3qhyevJNDbID1Jxw3Ja7Hn7JmpoZpUGUKDgbixzDgO5YBWOa2qyHKWpPrxprqetudmeg&oh=00_AQYtlW79iPsl2oWLG9NnrSz3gBQxTYtsLAH-INvbo3UpJA&oe=6B38E454",
+  "actualizado": "2026-12-28T23:57:22.058Z"
  },
  "historial": [
   {
@@ -168,6 +168,21 @@
    "tipo": "Video",
    "link": "https://www.facebook.com/reel/1170381255874301/",
    "fecha": "2026-12-27T02:48:00+0000"
+  },
+  "29492821807007506": {
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "vistas": 0,
+     "alcance": null,
+     "likes": 0,
+     "comentarios": 0
+    }
+   ],
+   "texto": "Se te cae la tostada: ¿la comés igual o la tirás? 🍞",
+   "tipo": "Video",
+   "link": "https://www.facebook.com/reel/29492821807007506/",
+   "fecha": "2026-12-28T23:56:52+0000"
   }
  }
 }
