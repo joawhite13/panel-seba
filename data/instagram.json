@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "curiosidades.conseba",
   "nombre": "curiosidadesconseba",
-  "foto": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/977497818_17908595397416016_6810860602710248259_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=rsc-FeKsk00Q7kNvwEtY0uO&_nc_oc=AdoKWZcAH1ExwRWJRk5i_Fx0mz_IDV19-hmEWDRswVEjXpieN62pGctox4BUiw6srxw&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=ta6GMIBX33E9A2OZMM-jfg&oh=00_AQZ0oOmYS6A2wKsa0Ze1v8yvLPc0yRjqxWzOtfvSCvD6pw&oe=6B3B64A5",
-  "actualizado": "2026-12-30T22:11:59.966Z"
+  "foto": "https://scontent-sjc6-1.xx.fbcdn.net/v/t51.82787-15/977497818_17908595397416016_6810860602710248259_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=rsc-FeKsk00Q7kNvwGKeS0W&_nc_oc=AdpCJWhXI0-xpxlO7aqvDkm1Xq39dn0w0oYA9xuXFEg1BlRMOV59qY9CbsXQqbT-U0M&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=tyz4aInvpKGtalAvtM34lA&oh=00_AQaZQZC3ziguypVRxaxIznXtEgnpRMuJ03lhcyms3W-F3w&oe=6B3B9CE5",
+  "actualizado": "2026-12-31T02:47:58.296Z"
  },
  "historial": [
   {
@@ -50,6 +50,12 @@
   },
   {
    "fecha": "2026-12-30",
+   "seguidores": 13,
+   "siguiendo": 0,
+   "publicaciones": 5
+  },
+  {
+   "fecha": "2026-12-31",
    "seguidores": 13,
    "siguiendo": 0,
    "publicaciones": 5
@@ -129,13 +135,22 @@
      "comentarios": 0,
      "guardados": 1,
      "compartidos": 6
+    },
+    {
+     "fecha": "2026-12-31",
+     "vistas": 1229,
+     "alcance": 1031,
+     "likes": 67,
+     "comentarios": 0,
+     "guardados": 1,
+     "compartidos": 6
     }
    ],
    "texto": "Mandáselo a ese amigo que nunca se agarra del caño 💥",
    "tipo": "Reel",
    "link": "https://www.instagram.com/reel/DhTBWUyBiuO/",
    "fecha": "2026-12-23T16:08:49+0000",
-   "miniatura": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958174805_1053033217846250_4357838600769099401_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ThO9agyFH5wQ7kNvwFurVSm&_nc_oc=AdoJz_xeG9Hl88s5NhhZiXpuwHwbnx-bgYAWvLLTvO-uOUvdPObPA_jcK7NjwXUKCQs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kAp5-Qx3JJ_I9nzFsl5JFw&_nc_tpa=Q5bMBQINoXc_tT_yxSybpGUjh2sBirw7KrI4Tbpm4a20oaWnXJOQrLe6K6co4F1V5677xZUOv9dd85lu7g&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYcapTnRLBCy3UzUMKUhz68cB9MzVZIU9MpfRfEoM2y3w&oe=6B3B659E"
+   "miniatura": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958174805_1053033217846250_4357838600769099401_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ThO9agyFH5wQ7kNvwESk8tB&_nc_oc=Adp3Hvs_n1HljSSQ4TVwFxhUKYCcKYAzV6bfydsco1xfKk1377g-2pPtndh6GeP3hBk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sqEkcpZPLWyv4ugTrM9MVQ&_nc_tpa=Q5bMBQJH3QwlcssSg7WxrSDwNH2IDwxnHkf0tDZQyFOLmX0EAfvOe3dRleDFVyd19Mays3QPhmqHL5gfig&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQa6934k4UOvs6OwzVe3ow94E6ng_OTPijBaeRjNReSOTw&oe=6B3B9DDE"
   },
   "18196498147409262": {
    "historial": [
@@ -201,13 +216,22 @@
      "comentarios": 0,
      "guardados": 0,
      "compartidos": 0
+    },
+    {
+     "fecha": "2026-12-31",
+     "vistas": 593,
+     "alcance": 533,
+     "likes": 28,
+     "comentarios": 0,
+     "guardados": 0,
+     "compartidos": 0
     }
    ],
    "texto": "Mandáselo a ese amigo que no se baña, así que esto nunca le pasó 🚿",
    "tipo": "Reel",
    "link": "https://www.instagram.com/reel/DhV1PH3OXQX/",
    "fecha": "2026-12-24T18:20:38+0000",
-   "miniatura": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958923583_1520227703570865_3163980202726585918_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=do9hZ7SdR_MQ7kNvwG4JAUa&_nc_oc=Adq1xpAGSHTq8XpKWq99tU5UUfjAsMPm0NMUsY2FQnIO8BUP-W7rseb8sF1txORI7zI&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kAp5-Qx3JJ_I9nzFsl5JFw&_nc_tpa=Q5bMBQLMmD4MFRXQH7m499MaYQT7eyDfPCkczCz8rToa3i2ueseYaIxsnOYh_fVzLASGW2GWv01sFsT3vg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQaLgUoxKiBaG0yg-yQNeThl90xHwlCq96oBTDX7Aellfw&oe=6B3B6805"
+   "miniatura": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/958923583_1520227703570865_3163980202726585918_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ScRE2X-xDYoQ7kNvwFwwS8k&_nc_oc=AdpWGE3Jjb3tQAHH1wU60UyJtuWDD4-ipBQwCfMSNT3_h5nFllNZ-nt4r2lYERFxADQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sqEkcpZPLWyv4ugTrM9MVQ&_nc_tpa=Q5bMBQLH7nLZqY-YUYPaX3eHmzQePPaUtJEGw3AdKzlkae3K_398vyERGJ3M31D0pEER8guEKaIcHPXZJQ&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQa5Lp3adMh3kUd6xruYC-VEgj7jNMxt7eCz-iGA_CSi7A&oe=6B3BA045"
   },
   "18124258078971676": {
    "historial": [
@@ -255,13 +279,22 @@
      "comentarios": 0,
      "guardados": 1,
      "compartidos": 1
+    },
+    {
+     "fecha": "2026-12-31",
+     "vistas": 1659,
+     "alcance": 1341,
+     "likes": 41,
+     "comentarios": 0,
+     "guardados": 1,
+     "compartidos": 1
     }
    ],
    "texto": "Mandáselo al que abre la heladera cada cinco minutos a ver si apareció algo nuevo 👀",
    "tipo": "Reel",
    "link": "https://www.instagram.com/reel/DhZfCbApd6U/",
    "fecha": "2026-12-26T04:23:26+0000",
-   "miniatura": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/966512194_1716186653247429_3373277356655673425_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GNc0fes-zZQQ7kNvwGgp12A&_nc_oc=AdoRBp0vDh6eukHimg7F9g04CGdwzhjTWq8y760bgRmLX_V56OVO91WtOq9AUR27rDI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kAp5-Qx3JJ_I9nzFsl5JFw&_nc_tpa=Q5bMBQKn3OOeBaRf-0bqSR-HLGinlHdnJmdEdSpwgSMW5a6pH854iYzDYBdCh7gL34nhc395FCeaCZBmgA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQb5MCXOSgJYeSlKbXtvttQJI3U3S2aWcWXPU9hz-gdfTA&oe=6B3B49B8"
+   "miniatura": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/966512194_1716186653247429_3373277356655673425_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GNc0fes-zZQQ7kNvwGbnwcO&_nc_oc=AdruIMoZ6qzOQejJPkZzvlSNfF0Tag3wNAFJkqBi_JICW6vT6m4AHTAIWwRpGQzJxUs&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sqEkcpZPLWyv4ugTrM9MVQ&_nc_tpa=Q5bMBQKC50srhxIOZC6PGvzH7XUV2Px7TBKcIVw8qqG6xJIjp5ZQG5SBnC-dP5cNvmzaRQn2JMTXczjI1Q&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQaUNdrr6n-zWpGMrYUxqeGqqALulRk9rkhnmBbvvkxHKg&oe=6B3B81F8"
   },
   "18174409096488546": {
    "historial": [
@@ -300,13 +333,22 @@
      "comentarios": 0,
      "guardados": 2,
      "compartidos": 0
+    },
+    {
+     "fecha": "2026-12-31",
+     "vistas": 1542,
+     "alcance": 1334,
+     "likes": 79,
+     "comentarios": 0,
+     "guardados": 2,
+     "compartidos": 0
     }
    ],
    "texto": "¿Qué canción cantás siempre en la ducha? 🚿",
    "tipo": "Reel",
    "link": "https://www.instagram.com/reel/Dhb45uihx43/",
    "fecha": "2026-12-27T02:47:54+0000",
-   "miniatura": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/972856290_1203138912253077_8122175317287207728_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Cix5NOp6a9sQ7kNvwFte--W&_nc_oc=AdrKRXG3iT1LSS6sD98kNJRMeJZ0N1Ni27P8kjn3edlDC_sQQKJBshOv-DxbnKuASkA&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kAp5-Qx3JJ_I9nzFsl5JFw&_nc_tpa=Q5bMBQKEaYDZHgNQI6-vEGf1OF35oKlkU_FcxRT67LT9QF3QiXTL62cr5po4-byrSMgMJSThll6X42Pn3Q&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQaEst_NtKcta98ACBFBS0V2ciJpiS-HpzK_uQ5gQ07B6A&oe=6B3B4DD9"
+   "miniatura": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/972856290_1203138912253077_8122175317287207728_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Cix5NOp6a9sQ7kNvwG0ccQX&_nc_oc=Adq0ghByfEzImx2HdwwuSRBGL4AVrEtxE9fVcY4sYAAsvsHeNQqL7QvuIYMqI2qYOyk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sqEkcpZPLWyv4ugTrM9MVQ&_nc_tpa=Q5bMBQKcKdt-Q0AU-Ke0eRTzWZcZ9L1KcB3z4yOoDG7G2LIZiMS6KZIxnxIREoXauQz2-pmlCLDNzldmaw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYpW5Avj5XUobI_Bc1zVH9LgemeK7rlT8I8YBck4OKyqw&oe=6B3B8619"
   },
   "18425663887081598": {
    "historial": [
@@ -336,13 +378,22 @@
      "comentarios": 0,
      "guardados": 0,
      "compartidos": 0
+    },
+    {
+     "fecha": "2026-12-31",
+     "vistas": 377,
+     "alcance": 329,
+     "likes": 11,
+     "comentarios": 0,
+     "guardados": 0,
+     "compartidos": 0
     }
    ],
    "texto": "Se te cae la tostada: ¿la comés igual o la tirás? 🍞",
    "tipo": "Reel",
    "link": "https://www.instagram.com/reel/Dhgu5CFBwf2/",
    "fecha": "2026-12-28T23:56:45+0000",
-   "miniatura": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/958154716_1747041693421852_8699346992657934840_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=A4reBGu0ilQQ7kNvwGMwnEw&_nc_oc=AdrgkSzlCZzQXSpGVkDAVRwU0jH91BWaTnmDTCk_RmaKdm5HMFXCneRBV6waH20BX7Y&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=kAp5-Qx3JJ_I9nzFsl5JFw&_nc_tpa=Q5bMBQIeMYHd0nwkpfW6QMGmw4RnE055WVZu3BG_J11SsujdHA5zgPSh8w3t4iyJfTl-6MWKNSTXuChD1A&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQZTRSLqzlrHMRUX9qdgWP1-M9zco6RMI_OSW4A2WcTwJQ&oe=6B3B3DF4"
+   "miniatura": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/958154716_1747041693421852_8699346992657934840_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=A4reBGu0ilQQ7kNvwHONYkW&_nc_oc=AdpkgyDVh3HBUTuN-G5LeZLBA9ywS1PPi9gsdcBNnuwzqxWpd1n8Z8n-XPASwT6inNM&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sqEkcpZPLWyv4ugTrM9MVQ&_nc_tpa=Q5bMBQKr3S8NHJ2hEfr0YFp1AzcuwUCjCyqbPD4JQWyDJTFN6UBjFYLMd6NXZghIJSb7jRBAzgCneUoF2w&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQa0vsqyVUyY_hBgJrVPyPbHAmZCIaAeKw7hiKI_7ED6wg&oe=6B3BAE74"
   }
  }
 }
