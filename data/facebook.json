@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=LmQa1lJiEiwQ7kNvwGEMuZ8&_nc_oc=AdqT7zORNGyxqKKswgkr6NGF5jyJOjQgu_YrqsboFFMBGjPA9GHvWvS5w7sMSmUck50&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&edm=AJdBtusEAAAA&_nc_gid=78aOoFZIEZ-R1cPsmi6LKQ&_nc_tpa=Q5bMBQK0MLjQYFqqpEMOWkX4e9-oVtKNQuWcq6MhCAqMoY1MQB0zljD7ySHhmoxwJKD1vSf1tHt8G8BW6A&oh=00_AQbtRfmOaofj1trE1doApbTju6EpDR-4qLvMth3Rx776-w&oe=6B3C6854",
-  "actualizado": "2026-12-31T18:50:26.917Z"
+  "foto": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/965092216_122093350419603498_4806259365806900015_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=LmQa1lJiEiwQ7kNvwFDNo0_&_nc_oc=Adp5AxLypLZjuhNwp7cHajqFKVGnQUqy99hn0CGvfmNHDItzFJraZiYUYZsSmsakxyM&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&edm=AJdBtusEAAAA&_nc_gid=3yVrVeNS_r3J6gLTthr0ww&_nc_tpa=Q5bMBQIEPfMwJvlLiiKS5xeg9jLE0fNDqLVMaDZIMgMGimNzQdt6XGqsnoeh5pywFo6Uvg-rQddxfFJZuA&oh=00_AQbsPlm6yx3JbmVTqwQQffy5ASIGt8Ne71bzc_Qo963uig&oe=6B3CD8D4",
+  "actualizado": "2027-01-01T00:44:43.520Z"
  },
  "historial": [
   {
@@ -40,6 +40,10 @@
   },
   {
    "fecha": "2026-12-31",
+   "seguidores": 0
+  },
+  {
+   "fecha": "2027-01-01",
    "seguidores": 0
   }
  ],
@@ -97,6 +101,13 @@
     },
     {
      "fecha": "2026-12-31",
+     "vistas": 3,
+     "alcance": null,
+     "likes": 1,
+     "comentarios": 0
+    },
+    {
+     "fecha": "2027-01-01",
      "vistas": 3,
      "alcance": null,
      "likes": 1,
@@ -165,6 +176,13 @@
      "alcance": null,
      "likes": 2,
      "comentarios": 0
+    },
+    {
+     "fecha": "2027-01-01",
+     "vistas": 206,
+     "alcance": null,
+     "likes": 2,
+     "comentarios": 0
     }
    ],
    "texto": "Mandáselo a ese amigo que no se baña, así que esto nunca le pasó 🚿",
@@ -215,6 +233,13 @@
      "alcance": null,
      "likes": 2,
      "comentarios": 0
+    },
+    {
+     "fecha": "2027-01-01",
+     "vistas": 216,
+     "alcance": null,
+     "likes": 2,
+     "comentarios": 0
     }
    ],
    "texto": "Mandáselo al que abre la heladera cada cinco minutos a ver si apareció algo nuevo 👀",
@@ -258,6 +283,13 @@
      "alcance": null,
      "likes": 6,
      "comentarios": 0
+    },
+    {
+     "fecha": "2027-01-01",
+     "vistas": 196,
+     "alcance": null,
+     "likes": 6,
+     "comentarios": 0
     }
    ],
    "texto": "¿Qué canción cantás siempre en la ducha? 🚿",
@@ -290,6 +322,13 @@
     },
     {
      "fecha": "2026-12-31",
+     "vistas": 422,
+     "alcance": null,
+     "likes": 1,
+     "comentarios": 0
+    },
+    {
+     "fecha": "2027-01-01",
      "vistas": 422,
      "alcance": null,
      "likes": 1,
