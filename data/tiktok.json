@@ -2,8 +2,8 @@
  "cuenta": {
   "usuario": "Curiosidades con Seba",
   "nombre": "Curiosidades con Seba",
-  "foto": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=7dd22052&x-expires=1799017200&x-signature=dCtB9CLc9aPOu8YVt76U83eCAKY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=sg1",
-  "actualizado": "2027-01-01T23:45:21.059Z"
+  "foto": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/266352ec3a8760a8d091f2b148986d95~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=7a293073&x-expires=1799042400&x-signature=zvRD1zn4ZTd8eA%2BQZbmNLy45l1c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
+  "actualizado": "2027-01-02T06:32:08.177Z"
  },
  "historial": [
   {
@@ -62,6 +62,12 @@
   },
   {
    "fecha": "2027-01-01",
+   "seguidores": 2,
+   "likesTotales": 173,
+   "publicaciones": 5
+  },
+  {
+   "fecha": "2027-01-02",
    "seguidores": 2,
    "likesTotales": 173,
    "publicaciones": 5
@@ -132,13 +138,20 @@
      "likes": 21,
      "comentarios": 1,
      "compartidos": 0
+    },
+    {
+     "fecha": "2027-01-02",
+     "vistas": 424,
+     "likes": 21,
+     "comentarios": 1,
+     "compartidos": 0
     }
    ],
    "texto": "Mandáselo a ese amigo que nunca se agarra del caño 💥  #fisica #ciencia #curiosidades #aprendeentiktok #argentina  ",
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722629737863990580?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-23T22:27:44.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_babf05f6&x-expires=1798930800&x-signature=5xhNyyXs5EAPcZP0au2dXizl%2Fws%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0cYLu8RLQ6yElbBErEgfqDyFBfEABct5QKY0y~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_62c188b1&x-expires=1798956000&x-signature=424n0dVhmeNnssJOCuChBVaV6d4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   },
   "7722939106522582273": {
    "historial": [
@@ -204,13 +217,20 @@
      "likes": 30,
      "comentarios": 1,
      "compartidos": 0
+    },
+    {
+     "fecha": "2027-01-02",
+     "vistas": 538,
+     "likes": 30,
+     "comentarios": 1,
+     "compartidos": 0
     }
    ],
    "texto": "Mandáselo a ese amigo que no se baña, así que esto nunca le pasó 🚿  #fisica #ciencia #curiosidades #aprendeentiktok #ar",
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7722939106522582273?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-24T18:28:14.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_8a0eb5e2&x-expires=1798930800&x-signature=A6CVtp29xTKZbzsjVJbu5nZnW6A%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYCB9IIwuNAiKirZ0AInwlfoiIBAAAoICDE1It~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_91985db8&x-expires=1798956000&x-signature=O6vQCfYj8ZHwQBWpcq%2B6NDYEt8k%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   },
   "7723464676591357185": {
    "historial": [
@@ -262,13 +282,20 @@
      "likes": 86,
      "comentarios": 1,
      "compartidos": 1
+    },
+    {
+     "fecha": "2027-01-02",
+     "vistas": 1360,
+     "likes": 86,
+     "comentarios": 1,
+     "compartidos": 1
     }
    ],
    "texto": "Mandáselo al que abre la heladera cada cinco minutos a ver si apareció algo nuevo 👀 #fisica #ciencia #curiosidades #apr",
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7723464676591357185?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-26T04:27:46.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQvcwiAIuB14lKCEQwy2Auk6IfALvaAi1HII6C~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b5fb3a53&x-expires=1798930800&x-signature=x0nR3p3I7HjdPVDzCiLIvnfXF2A%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQvcwiAIuB14lKCEQwy2Auk6IfALvaAi1HII6C~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0b362fc7&x-expires=1798956000&x-signature=pJ50ug60EN%2FBbP2jjpjWiKgthBs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video"
   },
   "7723813254119607604": {
    "historial": [
@@ -313,13 +340,20 @@
      "likes": 23,
      "comentarios": 0,
      "compartidos": 1
+    },
+    {
+     "fecha": "2027-01-02",
+     "vistas": 399,
+     "likes": 23,
+     "comentarios": 0,
+     "compartidos": 1
     }
    ],
    "texto": "¿Qué canción cantás siempre en la ducha? 🚿 #fisica #ciencia #curiosidades #karaoke #argentina  ",
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7723813254119607604?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-27T03:00:38.000Z",
-   "miniatura": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooOtLG4gcFLPDLheIA2B84WrfzjzYAeoIgPCQs~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_19b9feae&x-expires=1798930800&x-signature=x%2FnDullyOEX3ZoXIKdKvC%2BGbTgQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooOtLG4gcFLPDLheIA2B84WrfzjzYAeoIgPCQs~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_21778151&x-expires=1798956000&x-signature=qOjNsChMlL1tGR0GMTz%2BNKKPQ2U%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   },
   "7724509711508294964": {
    "historial": [
@@ -350,13 +384,20 @@
      "likes": 13,
      "comentarios": 0,
      "compartidos": 2
+    },
+    {
+     "fecha": "2027-01-02",
+     "vistas": 150,
+     "likes": 13,
+     "comentarios": 0,
+     "compartidos": 2
     }
    ],
    "texto": "Se te cae la tostada: ¿la comés igual o la tirás? 🍞 #curiosidades #fisica #sabiasque #ciencia #argentina  ",
    "tipo": "Video",
    "link": "https://www.tiktok.com/@curiosidadesconseba/video/7724509711508294964?utm_campaign=tt4d_open_api&utm_source=sbawuc9odh34iuar27",
    "fecha": "2026-12-29T00:03:22.000Z",
-   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o05rMEDMQBBE3ZvafEAgQejFuvl8ZmEiZhZRc8~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3700fdd5&x-expires=1798930800&x-signature=%2B7w3Hf5xeyzgP1%2B7mbzsXpJYOtk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
+   "miniatura": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o05rMEDMQBBE3ZvafEAgQejFuvl8ZmEiZhZRc8~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_50a55f3c&x-expires=1798956000&x-signature=loQs6fMDbZkb%2BtBbUZAvG8igUpM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover"
   }
  }
 }
